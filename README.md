@@ -4,7 +4,7 @@
 
 This study asks whether six years of Korean irradiance history help a model trained on just one year of Tunisian data. The comparison also tests whether older local observations would help more. A second experiment swaps the countries.
 
-**Progress** · Data collection, quality checks and training-period exploration are complete. Forecast benchmarks, model fitting and final evaluation are pending. No improvement in forecast accuracy has been established.
+**Progress** · [2022 validation benchmarks](reports/baselines/README.md) are complete. Smart persistence reduced daylight mean absolute error relative to ordinary persistence by 72.33% in Tunisia and 70.19% in South Korea. Whether overseas training data helps remains open.
 
 ![Mean hourly irradiance by season for Tunis, Tozeur, Seoul and Daegu](reports/exploration/profiles.png)
 
@@ -33,7 +33,7 @@ The data come from the NASA Langley Research Center POWER Project through the NA
 
 ## Reproduce the study
 
-Use Python 3.11. The following PowerShell commands run from the repository root. The first three retrieval steps with `--fetch` require internet access. They download missing NASA responses and reuse local files. Run on a fresh checkout to keep the published reports available for comparison through Git.
+Use Python 3.11. The following PowerShell commands run from the repository root. The retrieval steps with `--fetch` require internet access. They download missing NASA responses and reuse local files. Run on a fresh checkout to keep the published reports available for comparison through Git.
 
 ```powershell
 py -3.11 -m venv .venv
@@ -47,6 +47,8 @@ python src/audit_archive.py
 python src/clean.py
 python src/recheck.py --fetch
 python src/explore.py
+python src/example_cloud.py --fetch
+python src/baselines.py
 python -m pytest -q
 ```
 

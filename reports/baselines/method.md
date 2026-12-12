@@ -1,0 +1,9 @@
+# Phase 06 · Baseline settings
+
+Use the Phase 01 rules and fixed city coordinates. No fitting or tuning. Predict hourly mean GHI at the start of each UTC hour using the preceding completed hour. Ordinary persistence (A0) repeats its GHI. Smart persistence (A) multiplies A0 by target clear-sky GHI divided by previous clear-sky GHI. When the previous estimate is strictly below 20 W/m², repeat A0. The cutoff is a design choice to avoid dividing by a small number. No clipping.
+
+As in Phase 05, use pvlib 0.16.1 Location.get_clearsky with Ineichen, common assumed altitude 0 m, altitude-derived pressure, default 12 °C solar-position temperature, apparent zenith, Kasten–Young 1989 relative air mass, pressure-adjusted absolute air mass, interpolated climatological Linke turbidity and default extraterrestrial radiation. Average twelve five-minute midpoint values from 02:30 to 57:30 minutes after the hour, including night zeros. Only time, fixed site attributes and climatology enter this estimate.
+
+Score 2022 UTC target starts only. Reindex each city independently including the last three hours of 2021. Use the same valid GHI target, three contiguous prior observations and geometric midpoint elevation strictly above 5° for both runs. Compute MAE and RMSE per city. Average the two city metrics equally within each country. Percentage reduction uses ordinary persistence as denominator. No 2023 or 2024 predictions or scores.
+
+For each of the twelve preselected local dates show all hours, including excluded ones. Identify the first and last positive clear-sky hours as sunrise and sunset windows. Use 25–75% inclusive NASA POWER CLOUD_AMT on eligible examples as a descriptive partial-cloud check. This is a chosen diagnostic range. The cloud product is regional and enters only after forecasts have been computed.

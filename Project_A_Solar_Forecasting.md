@@ -2,7 +2,7 @@
 
 **Mohamed Aziz El Arbi · ESEN · Business Information Systems**  
 Independent machine learning study for a GKS graduate application  
-**Status** — Phases 01–05 complete. [Archive](reports/archive/README.md) · [Audit](reports/audit.md) · [Training data exploration](reports/exploration/README.md). Baselines, training and evaluation remain pending.
+**Status** — Phases 01–06 complete. [Archive](reports/archive/README.md) · [Audit](reports/audit.md) · [Training data exploration](reports/exploration/README.md). [2022 benchmarks](reports/baselines/README.md). ML training and final evaluation remain pending.
 
 ## Research question
 
@@ -104,10 +104,10 @@ Use these proposed city reference points and keep the coordinates fixed. Record 
 
 Let G(t) be average GHI in the latest completed hour and S(t) the corresponding clear-sky estimate. Use pvlib with a documented clear-sky model such as Ineichen. Compute solar geometry at short intervals within each hour and average the estimates.
 
-- [ ] Ordinary persistence predicts G(t).
-- [ ] Smart persistence predicts G(t) × S(t+1) / S(t). When S(t) is below 20 W/m², use ordinary persistence to avoid unstable division. Record this threshold as a design choice.
-- [ ] Define the primary daylight sample by target-hour midpoint solar elevation above 5°. Keep all hours when building lags. Apply the same daylight and missing-data filters to every evaluated model.
-- [ ] Plot both baselines against observed GHI on the example days. Check sunrise, sunset and partly cloudy conditions.
+- [x] Ordinary persistence predicts G(t).
+- [x] Smart persistence predicts G(t) × S(t+1) / S(t). When S(t) is below 20 W/m², use ordinary persistence to avoid unstable division. Record this threshold as a design choice.
+- [x] Define the primary daylight sample by target-hour midpoint solar elevation above 5°. Keep all hours when building lags. Apply the same daylight and missing-data filters to every evaluated model.
+- [x] Plot both baselines against observed GHI on the example days. Check sunrise, sunset and partly cloudy conditions.
 
 **Done when** the predictions are finite, the code uses only known solar geometry for the future hour, and both baselines have 2022 validation scores.
 

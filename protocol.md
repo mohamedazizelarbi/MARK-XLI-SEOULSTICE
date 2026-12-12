@@ -2,7 +2,7 @@
 
 Mohamed Aziz El Arbi · ESEN · Phase 01 protocol v1 · 12 December 2026
 
-**All forecast results are pending.** This is a retrospective test of a simulated shortage of local training data. The primary question is whether adding 2015–2020 Korean examples to 2021 Tunisian examples lowers daylight mean absolute error (MAE) in Tunis and Tozeur. We expect lower error for C than B. Harm and inconclusive differences are equally reportable. Swapping countries is a separate secondary study.
+**[2022 baseline scores](reports/baselines/README.md) are available. Transfer results remain pending.** This is a retrospective test of a simulated shortage of local training data. The primary question is whether adding 2015–2020 Korean examples to 2021 Tunisian examples lowers daylight mean absolute error (MAE) in Tunis and Tozeur. We expect lower error for C than B. Harm and inconclusive differences are equally reportable. Swapping countries is a separate secondary study.
 
 ## Data and forecast clock
 
@@ -72,4 +72,4 @@ Compute site MAE = mean(|prediction − GHI|) and RMSE = √mean((prediction −
 | Amaro e Silva et al. (2024), [Impact of Stationarizing Solar Inputs on Very-Short-Term Spatio-Temporal Global Horizontal Irradiance (GHI) Forecasting](https://doi.org/10.3390/en17143527), [§§2.1–2.3](https://www.mdpi.com/1996-1073/17/14/3527) | Oahu Solar Measurement Grid, Hawaii, USA. 17 sensors over about 1 km². 10 s and 5 min ahead. | Compares raw persistence with persistence of clearness and clear-sky indices, alongside spatial models. Motivates scoring A and A0 separately. | Very short leads and a dense local network cannot establish hourly performance across countries. |
 | Cargan, Landa-Silva & Triguero (2024), [Local-global methods for generalised solar irradiance forecasting](https://doi.org/10.1007/s10489-024-05273-9), [§3.2 and experimental setup](https://link.springer.com/article/10.1007/s10489-024-05273-9) | 20 UK MIDAS locations mapped in Fig. 2. Six hourly forecast steps (1–6 h) after 12 history steps. | Local and pooled global models benchmark plant-holdout and nearest-neighbour variants. Motivates holding the learner fixed across training pools. | UK sites selected for low missingness and richer weather inputs limit inference about international transfer with GHI history alone. |
 
-These studies motivate the controls. None settles the sign of the Seoulstice gain. All predictions, fitted settings, scores, intervals and conclusions remain pending.
+These studies motivate the controls. None settles the sign of the Seoulstice gain. The [baseline settings](reports/baselines/method.md) document Phase 06. Fitted ML settings, transfer scores, intervals and final conclusions remain pending.
