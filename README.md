@@ -4,7 +4,7 @@
 
 This study asks whether six years of Korean irradiance history help a model trained on just one year of Tunisian data. The comparison also tests whether older local observations would help more. A second experiment swaps the countries.
 
-**Progress** · [2022 validation benchmarks](reports/baselines/README.md) are complete. Smart persistence reduced daylight mean absolute error relative to ordinary persistence by 72.33% in Tunisia and 70.19% in South Korea. Whether overseas training data helps remains open.
+**Progress** · [2022 validation benchmarks](reports/baselines/README.md) are complete. Smart persistence reduced daylight mean absolute error relative to ordinary persistence by 72.33% in Tunisia and 70.19% in South Korea. The [feature and leakage audit](reports/features/README.md) is complete. In the [first 2022 model comparison](reports/comparison/README.md), adding Korean history increased Tunisian MAE by 3.58%. Tuning and final testing remain pending.
 
 ![Mean hourly irradiance by season for Tunis, Tozeur, Seoul and Daegu](reports/exploration/profiles.png)
 
@@ -49,6 +49,9 @@ python src/recheck.py --fetch
 python src/explore.py
 python src/example_cloud.py --fetch
 python src/baselines.py
+python src/features.py
+python src/train.py
+python src/validation_margins.py
 python -m pytest -q
 ```
 

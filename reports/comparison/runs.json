@@ -1,0 +1,541 @@
+{
+  "base_commit": "f94fd580f4687a25e6866cb5f52465bb184c72e6",
+  "input_and_code_hashes": {
+    "data/processed/features.parquet": "ef1363369f414b343884e61286822f54d790361deb26b7301c88ebfa066b0471",
+    "reports/baselines/validation.csv": "baf94d529580c3e6e82b7a12ce84b23589367fd0592537583f79f6de074dc173",
+    "reports/archive/manifest.json": "dc38c829c322a29978c1ea79f2bc3f43df19dabf46be6d714f0cd2571b91ccc0",
+    "reports/features/counts.csv": "76bc2e48df089883bfb7a91667721505ce8186dc95d9c3bb91a6e59bf376b05a",
+    "src/audit_archive.py": "16b9a85d7d0570cf38c791105a1bb3d71a2365f64b78594713d3bf77206e789c",
+    "src/baselines.py": "41b5ad908cb857af25abdfe276740731f089c2e136f82bb951a0ec7d64900f25",
+    "src/clean.py": "fbc4b3693f7b4ff0acf176bbf345a74342853954163866f918c1dd00303396b5",
+    "src/collect.py": "bcfc53a8976485c35ead74d13dc5dfd1907e13d4cdb29430343bfe14d8746369",
+    "src/example_cloud.py": "7853058d564c1d4036d29fa6f16413ce6504b320f535739f4c4ebdeb35162aa3",
+    "src/explore.py": "ffc7507573066fcf449b53f3765ae0e23e6e9bcb6d577015b2208e6331460ee9",
+    "src/features.py": "743ffc5ad1ee1acc981fbf909cee183cf8dd8f9572e7eb6fe6be730f9c9aeb16",
+    "src/pilot.py": "5c1bcdd340e5fee4916ff043f434d0c275c34c18c917cc6a9157d1d54978ea2d",
+    "src/recheck.py": "d3e1afb21e91d6a978e8ec4b6efc743a18daba35a8bf5c76aabe9be613780bb9",
+    "src/train.py": "1c103f0b884a5edb30ad9ccb3471a3edfdb03b26bc31a3683c8d77bd96d63ed5",
+    "src/verify_clock.py": "7e1b98608003c5aede9ad38944541047169660be5ca917d018204f28b5c8a34c"
+  },
+  "python": "3.11.18",
+  "versions": {
+    "xgboost": "3.2.0",
+    "scikit-learn": "1.9.1",
+    "numpy": "2.4.6",
+    "pandas": "3.1.2",
+    "pvlib": "0.16.1",
+    "pyarrow": "26.0.1"
+  },
+  "nasa_api": [
+    "v2.10.5"
+  ],
+  "source_products": [
+    "SYN1DEG"
+  ],
+  "validation_year": 2022,
+  "features": [
+    "latest",
+    "previous",
+    "oldest",
+    "change",
+    "mean_3h",
+    "fraction",
+    "low_sun",
+    "elevation",
+    "hour_sin",
+    "hour_cos",
+    "day_sin",
+    "day_cos"
+  ],
+  "added_rows": {
+    "Tunisia": 48802,
+    "South Korea": 48828
+  },
+  "config": {
+    "objective": "reg:squarederror",
+    "random_state": 42,
+    "n_jobs": 1,
+    "tree_method": "hist",
+    "max_depth": 3,
+    "learning_rate": 0.05,
+    "n_estimators": 200,
+    "subsample": 1.0,
+    "colsample_bytree": 1.0
+  },
+  "ridge": {
+    "alpha": 1.0,
+    "solver": "svd"
+  },
+  "ridge_scaling": "training-only StandardScaler",
+  "clipping": false,
+  "runs": [
+    {
+      "country": "Tunisia",
+      "method": "ridge",
+      "run": "B",
+      "train": 8128,
+      "validation": 8128,
+      "by_site_year": {
+        "Tozeur/2021": 4075,
+        "Tunis/2021": 4053
+      },
+      "artefact": "Tunisia_B_ridge.json",
+      "sha256": "d1cd3dd7001debfb1d5b61196fec34c4a201888abcd69a2487514b85c86fed85",
+      "negative_predictions": 63,
+      "scores": [
+        {
+          "area": "Tunis",
+          "mae": 33.16302611078233,
+          "rmse": 49.505319549061426
+        },
+        {
+          "area": "Tozeur",
+          "mae": 25.41972040449257,
+          "rmse": 34.86455823652651
+        },
+        {
+          "area": "Tunisia",
+          "mae": 29.291373257637453,
+          "rmse": 42.184938892793966
+        }
+      ]
+    },
+    {
+      "country": "South Korea",
+      "method": "ridge",
+      "run": "B",
+      "train": 8126,
+      "validation": 8134,
+      "by_site_year": {
+        "Daegu/2021": 4066,
+        "Seoul/2021": 4060
+      },
+      "artefact": "South_Korea_B_ridge.json",
+      "sha256": "e58ec669a55130fc68bd2a954048162478f6841ed762ff5fcfc59a87ee308b87",
+      "negative_predictions": 85,
+      "scores": [
+        {
+          "area": "Seoul",
+          "mae": 34.85896580879917,
+          "rmse": 48.77971644815236
+        },
+        {
+          "area": "Daegu",
+          "mae": 32.58810092732458,
+          "rmse": 44.68655615274362
+        },
+        {
+          "area": "South Korea",
+          "mae": 33.72353336806188,
+          "rmse": 46.73313630044799
+        }
+      ]
+    },
+    {
+      "country": "Tunisia",
+      "method": "ridge",
+      "run": "C",
+      "train": 56956,
+      "validation": 8128,
+      "by_site_year": {
+        "Daegu/2015": 4066,
+        "Daegu/2016": 4079,
+        "Daegu/2017": 4070,
+        "Daegu/2018": 4071,
+        "Daegu/2019": 4069,
+        "Daegu/2020": 4079,
+        "Seoul/2015": 4061,
+        "Seoul/2016": 4071,
+        "Seoul/2017": 4063,
+        "Seoul/2018": 4063,
+        "Seoul/2019": 4064,
+        "Seoul/2020": 4072,
+        "Tozeur/2021": 4075,
+        "Tunis/2021": 4053
+      },
+      "artefact": "Tunisia_C_ridge.json",
+      "sha256": "a30f288642cb5393349b9791e044e4443cd35d5ecf46d1cc60fc73174b3597a4",
+      "negative_predictions": 29,
+      "scores": [
+        {
+          "area": "Tunis",
+          "mae": 35.94148156948272,
+          "rmse": 53.4798714717268
+        },
+        {
+          "area": "Tozeur",
+          "mae": 28.812786329778902,
+          "rmse": 38.31442441541248
+        },
+        {
+          "area": "Tunisia",
+          "mae": 32.37713394963081,
+          "rmse": 45.89714794356964
+        }
+      ]
+    },
+    {
+      "country": "South Korea",
+      "method": "ridge",
+      "run": "C",
+      "train": 56928,
+      "validation": 8134,
+      "by_site_year": {
+        "Daegu/2021": 4066,
+        "Seoul/2021": 4060,
+        "Tozeur/2015": 4076,
+        "Tozeur/2016": 4086,
+        "Tozeur/2017": 4075,
+        "Tozeur/2018": 4076,
+        "Tozeur/2019": 4076,
+        "Tozeur/2020": 4086,
+        "Tunis/2015": 4051,
+        "Tunis/2016": 4061,
+        "Tunis/2017": 4052,
+        "Tunis/2018": 4051,
+        "Tunis/2019": 4051,
+        "Tunis/2020": 4061
+      },
+      "artefact": "South_Korea_C_ridge.json",
+      "sha256": "6a74637bcdf5db7bae6eb994b08e0e27c71c19e731c0a732f21abb5526c9666d",
+      "negative_predictions": 162,
+      "scores": [
+        {
+          "area": "Seoul",
+          "mae": 39.08196381134184,
+          "rmse": 54.19436841665611
+        },
+        {
+          "area": "Daegu",
+          "mae": 36.47041519255585,
+          "rmse": 50.29982904620957
+        },
+        {
+          "area": "South Korea",
+          "mae": 37.77618950194885,
+          "rmse": 52.24709873143284
+        }
+      ]
+    },
+    {
+      "country": "Tunisia",
+      "method": "ridge",
+      "run": "D",
+      "train": 56930,
+      "validation": 8128,
+      "by_site_year": {
+        "Tozeur/2015": 4076,
+        "Tozeur/2016": 4086,
+        "Tozeur/2017": 4075,
+        "Tozeur/2018": 4076,
+        "Tozeur/2019": 4076,
+        "Tozeur/2020": 4086,
+        "Tozeur/2021": 4075,
+        "Tunis/2015": 4051,
+        "Tunis/2016": 4061,
+        "Tunis/2017": 4052,
+        "Tunis/2018": 4051,
+        "Tunis/2019": 4051,
+        "Tunis/2020": 4061,
+        "Tunis/2021": 4053
+      },
+      "artefact": "Tunisia_D_ridge.json",
+      "sha256": "2f9c5229c868a2f7896dc2738421643ba9ebf0946157ab2a38599825f6694126",
+      "negative_predictions": 60,
+      "scores": [
+        {
+          "area": "Tunis",
+          "mae": 33.25055890272441,
+          "rmse": 49.558095677428106
+        },
+        {
+          "area": "Tozeur",
+          "mae": 25.35583367528357,
+          "rmse": 34.86790230546991
+        },
+        {
+          "area": "Tunisia",
+          "mae": 29.30319628900399,
+          "rmse": 42.21299899144901
+        }
+      ]
+    },
+    {
+      "country": "South Korea",
+      "method": "ridge",
+      "run": "D",
+      "train": 56960,
+      "validation": 8134,
+      "by_site_year": {
+        "Daegu/2015": 4066,
+        "Daegu/2016": 4079,
+        "Daegu/2017": 4070,
+        "Daegu/2018": 4071,
+        "Daegu/2019": 4069,
+        "Daegu/2020": 4079,
+        "Daegu/2021": 4069,
+        "Seoul/2015": 4061,
+        "Seoul/2016": 4071,
+        "Seoul/2017": 4063,
+        "Seoul/2018": 4063,
+        "Seoul/2019": 4064,
+        "Seoul/2020": 4072,
+        "Seoul/2021": 4063
+      },
+      "artefact": "South_Korea_D_ridge.json",
+      "sha256": "a777659df4479b1eca7b3a58ac52a562a2f77996b1738d959883348f6a77b3ec",
+      "negative_predictions": 82,
+      "scores": [
+        {
+          "area": "Seoul",
+          "mae": 34.626592134013435,
+          "rmse": 48.735529140798704
+        },
+        {
+          "area": "Daegu",
+          "mae": 32.36388186026248,
+          "rmse": 44.60503256503222
+        },
+        {
+          "area": "South Korea",
+          "mae": 33.49523699713796,
+          "rmse": 46.67028085291546
+        }
+      ]
+    },
+    {
+      "country": "Tunisia",
+      "method": "xgboost",
+      "run": "B",
+      "train": 8128,
+      "validation": 8128,
+      "by_site_year": {
+        "Tozeur/2021": 4075,
+        "Tunis/2021": 4053
+      },
+      "artefact": "Tunisia_B.ubj",
+      "sha256": "358a4d240907ca27ade1c227a10ed1d5dfdf55a1bd1235ad8ecd04fc359b5031",
+      "negative_predictions": 0,
+      "scores": [
+        {
+          "area": "Tunis",
+          "mae": 29.680881375576707,
+          "rmse": 46.22855401994983
+        },
+        {
+          "area": "Tozeur",
+          "mae": 20.411427896297063,
+          "rmse": 30.652878929870987
+        },
+        {
+          "area": "Tunisia",
+          "mae": 25.046154635936887,
+          "rmse": 38.44071647491041
+        }
+      ]
+    },
+    {
+      "country": "South Korea",
+      "method": "xgboost",
+      "run": "B",
+      "train": 8126,
+      "validation": 8134,
+      "by_site_year": {
+        "Daegu/2021": 4066,
+        "Seoul/2021": 4060
+      },
+      "artefact": "South_Korea_B.ubj",
+      "sha256": "827982ca2bc1ef495e3a15f11a4916ba8c2fc44048c381bac681022156a56f24",
+      "negative_predictions": 0,
+      "scores": [
+        {
+          "area": "Seoul",
+          "mae": 27.946765672541474,
+          "rmse": 43.455893388591264
+        },
+        {
+          "area": "Daegu",
+          "mae": 26.576970086244135,
+          "rmse": 40.444019824954644
+        },
+        {
+          "area": "South Korea",
+          "mae": 27.261867879392803,
+          "rmse": 41.94995660677296
+        }
+      ]
+    },
+    {
+      "country": "Tunisia",
+      "method": "xgboost",
+      "run": "C",
+      "train": 56956,
+      "validation": 8128,
+      "by_site_year": {
+        "Daegu/2015": 4066,
+        "Daegu/2016": 4079,
+        "Daegu/2017": 4070,
+        "Daegu/2018": 4071,
+        "Daegu/2019": 4069,
+        "Daegu/2020": 4079,
+        "Seoul/2015": 4061,
+        "Seoul/2016": 4071,
+        "Seoul/2017": 4063,
+        "Seoul/2018": 4063,
+        "Seoul/2019": 4064,
+        "Seoul/2020": 4072,
+        "Tozeur/2021": 4075,
+        "Tunis/2021": 4053
+      },
+      "artefact": "Tunisia_C.ubj",
+      "sha256": "3c51b7a9a4a9d63b3ea55018d8e8e57aaaa13509e462a09abc74ccc6af9aabac",
+      "negative_predictions": 0,
+      "scores": [
+        {
+          "area": "Tunis",
+          "mae": 30.555138985570995,
+          "rmse": 49.196231032146535
+        },
+        {
+          "area": "Tozeur",
+          "mae": 21.33245174188078,
+          "rmse": 31.930418265514366
+        },
+        {
+          "area": "Tunisia",
+          "mae": 25.94379536372589,
+          "rmse": 40.56332464883045
+        }
+      ]
+    },
+    {
+      "country": "South Korea",
+      "method": "xgboost",
+      "run": "C",
+      "train": 56928,
+      "validation": 8134,
+      "by_site_year": {
+        "Daegu/2021": 4066,
+        "Seoul/2021": 4060,
+        "Tozeur/2015": 4076,
+        "Tozeur/2016": 4086,
+        "Tozeur/2017": 4075,
+        "Tozeur/2018": 4076,
+        "Tozeur/2019": 4076,
+        "Tozeur/2020": 4086,
+        "Tunis/2015": 4051,
+        "Tunis/2016": 4061,
+        "Tunis/2017": 4052,
+        "Tunis/2018": 4051,
+        "Tunis/2019": 4051,
+        "Tunis/2020": 4061
+      },
+      "artefact": "South_Korea_C.ubj",
+      "sha256": "ca9f319737f2e78344098bec0e260dd258c1fd5c64dd23fda927e10ebd2e03f6",
+      "negative_predictions": 12,
+      "scores": [
+        {
+          "area": "Seoul",
+          "mae": 35.216235910685754,
+          "rmse": 48.70703476954237
+        },
+        {
+          "area": "Daegu",
+          "mae": 32.21430505963866,
+          "rmse": 45.10726292022057
+        },
+        {
+          "area": "South Korea",
+          "mae": 33.71527048516221,
+          "rmse": 46.90714884488147
+        }
+      ]
+    },
+    {
+      "country": "Tunisia",
+      "method": "xgboost",
+      "run": "D",
+      "train": 56930,
+      "validation": 8128,
+      "by_site_year": {
+        "Tozeur/2015": 4076,
+        "Tozeur/2016": 4086,
+        "Tozeur/2017": 4075,
+        "Tozeur/2018": 4076,
+        "Tozeur/2019": 4076,
+        "Tozeur/2020": 4086,
+        "Tozeur/2021": 4075,
+        "Tunis/2015": 4051,
+        "Tunis/2016": 4061,
+        "Tunis/2017": 4052,
+        "Tunis/2018": 4051,
+        "Tunis/2019": 4051,
+        "Tunis/2020": 4061,
+        "Tunis/2021": 4053
+      },
+      "artefact": "Tunisia_D.ubj",
+      "sha256": "c1ad6558b24b4c8f4f4c3ba3af227f1ad2392b5ccc06948be72d23d869ad7649",
+      "negative_predictions": 2,
+      "scores": [
+        {
+          "area": "Tunis",
+          "mae": 28.927433009532553,
+          "rmse": 45.29527143653986
+        },
+        {
+          "area": "Tozeur",
+          "mae": 19.427934610957692,
+          "rmse": 29.742892214534795
+        },
+        {
+          "area": "Tunisia",
+          "mae": 24.17768381024512,
+          "rmse": 37.51908182553733
+        }
+      ]
+    },
+    {
+      "country": "South Korea",
+      "method": "xgboost",
+      "run": "D",
+      "train": 56960,
+      "validation": 8134,
+      "by_site_year": {
+        "Daegu/2015": 4066,
+        "Daegu/2016": 4079,
+        "Daegu/2017": 4070,
+        "Daegu/2018": 4071,
+        "Daegu/2019": 4069,
+        "Daegu/2020": 4079,
+        "Daegu/2021": 4069,
+        "Seoul/2015": 4061,
+        "Seoul/2016": 4071,
+        "Seoul/2017": 4063,
+        "Seoul/2018": 4063,
+        "Seoul/2019": 4064,
+        "Seoul/2020": 4072,
+        "Seoul/2021": 4063
+      },
+      "artefact": "South_Korea_D.ubj",
+      "sha256": "802c79802ca92ed06e636d856b19760fafd20c497936ed6aeb742b48f2405077",
+      "negative_predictions": 0,
+      "scores": [
+        {
+          "area": "Seoul",
+          "mae": 26.95229821882546,
+          "rmse": 42.70430541045264
+        },
+        {
+          "area": "Daegu",
+          "mae": 25.338736501903153,
+          "rmse": 39.46685951559142
+        },
+        {
+          "area": "South Korea",
+          "mae": 26.14551736036431,
+          "rmse": 41.085582463022035
+        }
+      ]
+    }
+  ]
+}

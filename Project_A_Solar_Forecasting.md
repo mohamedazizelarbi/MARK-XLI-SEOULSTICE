@@ -2,7 +2,7 @@
 
 **Mohamed Aziz El Arbi · ESEN · Business Information Systems**  
 Independent machine learning study for a GKS graduate application  
-**Status** — Phases 01–06 complete. [Archive](reports/archive/README.md) · [Audit](reports/audit.md) · [Training data exploration](reports/exploration/README.md). [2022 benchmarks](reports/baselines/README.md). ML training and final evaluation remain pending.
+**Status** — Phases 01–08 complete. [Archive](reports/archive/README.md) · [Audit](reports/audit.md) · [Training data exploration](reports/exploration/README.md). [2022 benchmarks](reports/baselines/README.md). [Feature audit](reports/features/README.md). [First validation comparison](reports/comparison/README.md). Tuning and final evaluation remain pending.
 
 ## Research question
 
@@ -115,10 +115,10 @@ Let G(t) be average GHI in the latest completed hour and S(t) the corresponding 
 
 ### 07 · Create features and audit leakage
 
-- [ ] For each site use G(t), G(t−1), G(t−2), the latest change, a trailing three-hour mean, clear-sky fraction with a low-sun flag, target solar elevation and cyclical local hour and day of year.
-- [ ] Set the label to G(t+1). Require a contiguous hourly history. Never shift between sites. Exclude future observed weather, centered rolling windows and target-derived features.
-- [ ] Fit any learned scaling or imputation only on the training set for that run. Restrict the short-history runs to their permitted feature history as well as labels.
-- [ ] Test that changing future GHI leaves current predictors unchanged. Test site boundaries, year boundaries, missing hours and the low-sun fallback. Check that each training label precedes validation.
+- [x] For each site use G(t), G(t−1), G(t−2), the latest change, a trailing three-hour mean, clear-sky fraction with a low-sun flag, target solar elevation and cyclical local hour and day of year.
+- [x] Set the label to G(t+1). Require a contiguous hourly history. Never shift between sites. Exclude future observed weather, centered rolling windows and target-derived features.
+- [x] Fit any learned scaling or imputation only on the training set for that run. Restrict the short-history runs to their permitted feature history as well as labels.
+- [x] Test that changing future GHI leaves current predictors unchanged. Test site boundaries, year boundaries, missing hours and the low-sun fallback. Check that each training label precedes validation.
 
 **Done when** automated checks pass and one hand-worked forecast row agrees with the pipeline.
 
@@ -134,9 +134,9 @@ Pool the two target-country locations within each run. Evaluate each target site
 | C | B plus Seoul and Daegu, 2015–2020 | Added overseas history |
 | D | Tunis and Tozeur, 2015–2021 | Comparable duration of local history |
 
-- [ ] Start with ridge regression to catch pipeline mistakes. Train an XGBoost regressor for B, C and D using identical features, loss and seed. Record sample counts by site and year.
-- [ ] Treat B versus C as the effect of adding the selected Korean archive under this design. Compare C with D to contextualize the source of extra observations. If counts differ materially, repeat with equal-size added samples stratified by month.
-- [ ] Keep a run log with data version, configuration, code revision, seed, sample sizes and validation scores.
+- [x] Start with ridge regression to catch pipeline mistakes. Train an XGBoost regressor for B, C and D using identical features, loss and seed. Record sample counts by site and year.
+- [x] Treat B versus C as the effect of adding the selected Korean archive under this design. Compare C with D to contextualize the source of extra observations. If counts differ materially, repeat with equal-size added samples stratified by month.
+- [x] Keep a run log with data version, configuration, code revision, seed, sample sizes and validation scores.
 
 **Done when** all runs can predict on exactly the same eligible validation hours at both target sites.
 
