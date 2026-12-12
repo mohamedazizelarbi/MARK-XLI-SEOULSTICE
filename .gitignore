@@ -1,0 +1,17 @@
+/data/pilot/
+/data/raw/
+/data/recheck/
+/data/processed/
+/reports/exclusions.csv
+/reports/archive/errors.jsonl
+*.part
+.env
+.env.*
+*.pem
+*.key
+/.venv/
+/.tools/
+.pytest_cache/
+.ipynb_checkpoints/
+__pycache__/
+/PROJECT_STATUS.md

@@ -2,7 +2,7 @@
 
 **Mohamed Aziz El Arbi · ESEN · Business Information Systems**  
 Independent machine learning study for a GKS graduate application  
-**Status** — Research plan. Data retrieval, model training and evaluation are pending.
+**Status** — Phases 01–05 complete. [Archive](reports/archive/README.md) · [Audit](reports/audit.md) · [Training data exploration](reports/exploration/README.md). Baselines, training and evaluation remain pending.
 
 ## Research question
 
@@ -40,9 +40,9 @@ Budget about 35 hours, with extra time for API or data issues. Use **Standard sp
 
 ### 01 · Write the protocol
 
-- [ ] Read the NASA sources below. Find three to five relevant studies on hourly irradiance forecasting, smart persistence and cross-site learning. Record each paper’s DOI, locations, horizon, benchmark and main limitation. Verify each citation against the paper.
-- [ ] Write the primary comparison C versus B and the secondary comparisons C versus D and C versus A before training. The working hypothesis is lower error for C. Improvement, harm and uncertain effects are all reportable.
-- [ ] Define 2022 as validation and 2023–2024 as the final test in both directions. Use target timestamps in UTC to assign splits. Restrict test inspection to structural quality checks until the protocol is frozen.
+- [x] Read the NASA sources below. Find three to five relevant studies on hourly irradiance forecasting, smart persistence and cross-site learning. Record each paper’s DOI, locations, horizon, benchmark and main limitation. Verify each citation against the paper.
+- [x] Write the primary comparison C versus B and the secondary comparisons C versus D and C versus A before training. The working hypothesis is lower error for C. Improvement, harm and uncertain effects are all reportable.
+- [x] Define 2022 as validation and 2023–2024 as the final test in both directions. Use target timestamps in UTC to assign splits. Restrict test inspection to structural quality checks until the protocol is frozen.
 
 **Done when** a reader can identify the forecast horizon, target, sites, decision metric and held-out years in `protocol.md`.
 
@@ -52,9 +52,11 @@ Use a local Python 3.11 environment, Git and a notebook editor. A CPU is suffici
 
 ```powershell
 py -3.11 -m venv .venv
-.\.venv\Scripts\python.exe -m pip install requests pandas numpy pyarrow matplotlib pvlib scikit-learn xgboost jupyterlab pytest tzdata
+.\.venv\Scripts\python.exe -m pip install requests pandas numpy pyarrow matplotlib pvlib scikit-learn xgboost jupyterlab pytest tzdata pillow
 .\.venv\Scripts\python.exe -m pip freeze | Set-Content -Encoding ascii requirements.txt
 ```
+
+For the existing installation use `.\.venv\Scripts\python.exe` directly. See the [pilot instructions](reports/pilot/README.md) for the offline replay and optional pilot-only retrieval.
 
 Use these proposed city reference points and keep the coordinates fixed. Record the actual returned grid information where available.
 
@@ -65,17 +67,17 @@ Use these proposed city reference points and keep the coordinates fixed. Record 
 | Seoul | 37.5665 | 126.9780 | Asia/Seoul |
 | Daegu | 35.8714 | 128.6014 | Asia/Seoul |
 
-- [ ] Request January and July 2021 for Tunis and Seoul. Use the NASA POWER hourly point endpoint, community RE, parameter ALLSKY_SFC_SW_DWN, UTC and JSON. [Example Tunis January request](https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=ALLSKY_SFC_SW_DWN&community=RE&longitude=10.1815&latitude=36.8065&start=20210101&end=20210131&format=JSON&time-standard=UTC).
-- [ ] Read the response metadata and documentation. Confirm the units, missing-value marker and whether timestamps label interval starts or ends. Record the conversion to hourly mean W/m². For a one-hour interval, Wh/m² divided by one hour gives the same numerical value in W/m².
-- [ ] Plot three consecutive days in local time for each sample alongside solar elevation. Resolve any consistent sunrise or sunset offset before proceeding.
+- [x] Request January and July 2021 for Tunis and Seoul. Use the NASA POWER hourly point endpoint, community RE, parameter ALLSKY_SFC_SW_DWN, UTC and JSON. [Example Tunis January request](https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=ALLSKY_SFC_SW_DWN&community=RE&longitude=10.1815&latitude=36.8065&start=20210101&end=20210131&format=JSON&time-standard=UTC).
+- [x] Read the response metadata and documentation. Confirm the units, missing-value marker and whether timestamps label interval starts or ends. Record the conversion to hourly mean W/m². For a one-hour interval, Wh/m² divided by one hour gives the same numerical value in W/m².
+- [x] Plot three consecutive days in local time for each sample alongside solar elevation. Resolve any consistent sunrise or sunset offset before proceeding. [Plots and timing decision](reports/pilot/README.md).
 
 **Done when** all four requests can be repeated, each 31-day sample is reconciled against 744 expected hours, and the time alignment is documented.
 
 ### 03 · Build the full archive
 
-- [ ] Fetch one site-year per request for 2015–2024. Cache the 40 responses under `data/raw/<site>/<year>.json`. Retry transient errors with backoff, respect service limits and record failed requests.
-- [ ] Save query parameters, retrieval date, data version if supplied, checksum and row count in a manifest. Validate responses before marking downloads complete. Resume interrupted runs from the manifest.
-- [ ] Check against **87,672 scheduled hours per location and 350,688 total**. These are calendar counts. Report the actual valid counts separately.
+- [x] Fetch one site-year per request for 2015–2024. Cache the 40 responses under `data/raw/<site>/<year>.json`. Retry transient errors with backoff, respect service limits and record failed requests.
+- [x] Save query parameters, retrieval date, data version if supplied, checksum and row count in a manifest. Validate responses before marking downloads complete. Resume interrupted runs from the manifest.
+- [x] Check against **87,672 scheduled hours per location and 350,688 total**. These are calendar counts. Report the actual valid counts separately.
 
 **Done when** all 40 site-years have a recorded status and rerunning the collector reuses valid files.
 
@@ -83,18 +85,18 @@ Use these proposed city reference points and keep the coordinates fixed. Record 
 
 ### 04 · Clean and audit
 
-- [ ] Create one row per site and UTC hour. Retain source timestamp, interval start and end, local display time, coordinates, raw value, GHI and quality flags.
-- [ ] Replace documented fill codes with missing values. Check duplicate keys, gaps, negative values and suspicious flat stretches. Preserve true zeros. Investigate anomalies before excluding them.
-- [ ] Reindex each site to an hourly calendar before creating lags. Exclude examples missing required predictors or labels. Avoid filling gaps with future values.
-- [ ] Save `data/processed/hourly.parquet` and `reports/coverage.csv`. Include expected, present, missing, duplicate and eligible counts by site and year.
+- [x] Create one row per site and UTC hour. Retain source timestamp, interval start and end, local display time, coordinates, raw value, GHI and quality flags.
+- [x] Replace documented fill codes with missing values. Check duplicate keys, gaps, negative values and suspicious flat stretches. Preserve true zeros. Investigate anomalies before excluding them.
+- [x] Reindex each site to an hourly calendar before creating lags. Exclude examples missing required predictors or labels. Avoid filling gaps with future values.
+- [x] Save `data/processed/hourly.parquet` and `reports/coverage.csv`. Include expected, present, missing, duplicate and eligible counts by site and year.
 
 **Done when** keys are unique, exclusions reconcile with raw counts and gaps cannot create false one-hour pairs.
 
 ### 05 · Explore the development period
 
-- [ ] Plot typical daily profiles by site and season, daylight GHI distributions and hour-to-hour changes. Use training data for exploratory decisions.
-- [ ] Compare the distribution of cloud-related variability between countries after accounting for solar position. Identify where transfer might help or fail.
-- [ ] Pick example days using a documented rule, such as low, median and high variability. Write two expectations that can be checked later.
+- [x] Plot typical daily profiles by site and season, daylight GHI distributions and hour-to-hour changes. Use training data for exploratory decisions.
+- [x] Compare the distribution of cloud-related variability between countries after accounting for solar position. Identify where transfer might help or fail.
+- [x] Pick example days using a documented rule, such as low, median and high variability. Write two expectations that can be checked later.
 
 **Done when** every chart has a site, time period, unit and a one-sentence interpretation.
 

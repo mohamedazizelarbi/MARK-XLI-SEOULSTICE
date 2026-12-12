@@ -1,0 +1,2002 @@
+{
+  "Tunis/2015": {
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=ALLSKY_SFC_SW_DWN,TOA_SW_DWN,SZA&community=RE&longitude=10.1815&latitude=36.8065&start=20150101&end=20151231&format=JSON&time-standard=UTC",
+    "retrieved_utc": "2026-12-12T16:38:28+00:00",
+    "server_date": "Sat, 12 Dec 2026 16:38:29 GMT",
+    "status": "complete",
+    "expected": 8760,
+    "counts": {
+      "ALLSKY_SFC_SW_DWN": {
+        "present": 8760,
+        "valid": 8760
+      },
+      "TOA_SW_DWN": {
+        "present": 8760,
+        "valid": 8760
+      },
+      "SZA": {
+        "present": 8760,
+        "valid": 8760
+      }
+    },
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20150101",
+      "end": "20151231"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        10.181,
+        36.806,
+        54.49
+      ]
+    },
+    "messages": [],
+    "units": {
+      "ALLSKY_SFC_SW_DWN": "Wh/m^2",
+      "TOA_SW_DWN": "Wh/m^2",
+      "SZA": "Degrees"
+    },
+    "sha256": "9d54351a4194aaaaa6546e688e8b9b3abbb28e901d89711d74dc80a422d8206c"
+  },
+  "Tunis/2016": {
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=ALLSKY_SFC_SW_DWN,TOA_SW_DWN,SZA&community=RE&longitude=10.1815&latitude=36.8065&start=20160101&end=20161231&format=JSON&time-standard=UTC",
+    "retrieved_utc": "2026-12-12T16:38:30+00:00",
+    "server_date": "Sat, 12 Dec 2026 16:38:31 GMT",
+    "status": "complete",
+    "expected": 8784,
+    "counts": {
+      "ALLSKY_SFC_SW_DWN": {
+        "present": 8784,
+        "valid": 8784
+      },
+      "TOA_SW_DWN": {
+        "present": 8784,
+        "valid": 8784
+      },
+      "SZA": {
+        "present": 8784,
+        "valid": 8784
+      }
+    },
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20160101",
+      "end": "20161231"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        10.181,
+        36.806,
+        54.49
+      ]
+    },
+    "messages": [],
+    "units": {
+      "ALLSKY_SFC_SW_DWN": "Wh/m^2",
+      "TOA_SW_DWN": "Wh/m^2",
+      "SZA": "Degrees"
+    },
+    "sha256": "44153250b8d73806515050c89c99688e1de3e46e314cc374ea9471c9df74e0fb"
+  },
+  "Tunis/2017": {
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=ALLSKY_SFC_SW_DWN,TOA_SW_DWN,SZA&community=RE&longitude=10.1815&latitude=36.8065&start=20170101&end=20171231&format=JSON&time-standard=UTC",
+    "retrieved_utc": "2026-12-12T16:38:32+00:00",
+    "server_date": "Sat, 12 Dec 2026 16:38:33 GMT",
+    "status": "complete",
+    "expected": 8760,
+    "counts": {
+      "ALLSKY_SFC_SW_DWN": {
+        "present": 8760,
+        "valid": 8760
+      },
+      "TOA_SW_DWN": {
+        "present": 8760,
+        "valid": 8760
+      },
+      "SZA": {
+        "present": 8760,
+        "valid": 8760
+      }
+    },
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20170101",
+      "end": "20171231"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        10.181,
+        36.806,
+        54.49
+      ]
+    },
+    "messages": [],
+    "units": {
+      "ALLSKY_SFC_SW_DWN": "Wh/m^2",
+      "TOA_SW_DWN": "Wh/m^2",
+      "SZA": "Degrees"
+    },
+    "sha256": "ccdd6252746b6c4796d8a90baec574cfb673231b22e84d8a9c1e79da5f8c33eb"
+  },
+  "Tunis/2018": {
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=ALLSKY_SFC_SW_DWN,TOA_SW_DWN,SZA&community=RE&longitude=10.1815&latitude=36.8065&start=20180101&end=20181231&format=JSON&time-standard=UTC",
+    "retrieved_utc": "2026-12-12T16:38:34+00:00",
+    "server_date": "Sat, 12 Dec 2026 16:38:35 GMT",
+    "status": "complete",
+    "expected": 8760,
+    "counts": {
+      "ALLSKY_SFC_SW_DWN": {
+        "present": 8760,
+        "valid": 8760
+      },
+      "TOA_SW_DWN": {
+        "present": 8760,
+        "valid": 8760
+      },
+      "SZA": {
+        "present": 8760,
+        "valid": 8760
+      }
+    },
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20180101",
+      "end": "20181231"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        10.181,
+        36.806,
+        54.49
+      ]
+    },
+    "messages": [],
+    "units": {
+      "ALLSKY_SFC_SW_DWN": "Wh/m^2",
+      "TOA_SW_DWN": "Wh/m^2",
+      "SZA": "Degrees"
+    },
+    "sha256": "99c76b2172a40fb04f97ec3b74a26dd9d0eab1b6e45f39cff41645aad714559f"
+  },
+  "Tunis/2019": {
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=ALLSKY_SFC_SW_DWN,TOA_SW_DWN,SZA&community=RE&longitude=10.1815&latitude=36.8065&start=20190101&end=20191231&format=JSON&time-standard=UTC",
+    "retrieved_utc": "2026-12-12T16:38:38+00:00",
+    "server_date": "Sat, 12 Dec 2026 16:38:39 GMT",
+    "status": "complete",
+    "expected": 8760,
+    "counts": {
+      "ALLSKY_SFC_SW_DWN": {
+        "present": 8760,
+        "valid": 8760
+      },
+      "TOA_SW_DWN": {
+        "present": 8760,
+        "valid": 8760
+      },
+      "SZA": {
+        "present": 8760,
+        "valid": 8760
+      }
+    },
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20190101",
+      "end": "20191231"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        10.181,
+        36.806,
+        54.49
+      ]
+    },
+    "messages": [],
+    "units": {
+      "ALLSKY_SFC_SW_DWN": "Wh/m^2",
+      "TOA_SW_DWN": "Wh/m^2",
+      "SZA": "Degrees"
+    },
+    "sha256": "ea48e03a47616ea4d004b7635b0a6de5e644fe74a59e10fd9d67926e581a32b0"
+  },
+  "Tunis/2020": {
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=ALLSKY_SFC_SW_DWN,TOA_SW_DWN,SZA&community=RE&longitude=10.1815&latitude=36.8065&start=20200101&end=20201231&format=JSON&time-standard=UTC",
+    "retrieved_utc": "2026-12-12T16:38:45+00:00",
+    "server_date": "Sat, 12 Dec 2026 16:38:45 GMT",
+    "status": "complete",
+    "expected": 8784,
+    "counts": {
+      "ALLSKY_SFC_SW_DWN": {
+        "present": 8784,
+        "valid": 8784
+      },
+      "TOA_SW_DWN": {
+        "present": 8784,
+        "valid": 8784
+      },
+      "SZA": {
+        "present": 8784,
+        "valid": 8784
+      }
+    },
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20200101",
+      "end": "20201231"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        10.181,
+        36.806,
+        54.49
+      ]
+    },
+    "messages": [],
+    "units": {
+      "ALLSKY_SFC_SW_DWN": "Wh/m^2",
+      "TOA_SW_DWN": "Wh/m^2",
+      "SZA": "Degrees"
+    },
+    "sha256": "5e712d479f4eaf570f2da6c7dfd7cb7471257a1274c5dc063dcae54cc6684d39"
+  },
+  "Tunis/2021": {
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=ALLSKY_SFC_SW_DWN,TOA_SW_DWN,SZA&community=RE&longitude=10.1815&latitude=36.8065&start=20210101&end=20211231&format=JSON&time-standard=UTC",
+    "retrieved_utc": "2026-12-12T16:38:47+00:00",
+    "server_date": "Sat, 12 Dec 2026 16:38:48 GMT",
+    "status": "complete",
+    "expected": 8760,
+    "counts": {
+      "ALLSKY_SFC_SW_DWN": {
+        "present": 8760,
+        "valid": 8760
+      },
+      "TOA_SW_DWN": {
+        "present": 8760,
+        "valid": 8760
+      },
+      "SZA": {
+        "present": 8760,
+        "valid": 8760
+      }
+    },
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20210101",
+      "end": "20211231"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        10.181,
+        36.806,
+        54.49
+      ]
+    },
+    "messages": [],
+    "units": {
+      "ALLSKY_SFC_SW_DWN": "Wh/m^2",
+      "TOA_SW_DWN": "Wh/m^2",
+      "SZA": "Degrees"
+    },
+    "sha256": "854e8a1ff32744b5b753ce8391f2f24830ffe3dbb858ddcec38a8cb51bcd7388"
+  },
+  "Tunis/2022": {
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=ALLSKY_SFC_SW_DWN,TOA_SW_DWN,SZA&community=RE&longitude=10.1815&latitude=36.8065&start=20220101&end=20221231&format=JSON&time-standard=UTC",
+    "retrieved_utc": "2026-12-12T16:38:50+00:00",
+    "server_date": "Sat, 12 Dec 2026 16:38:51 GMT",
+    "status": "complete",
+    "expected": 8760,
+    "counts": {
+      "ALLSKY_SFC_SW_DWN": {
+        "present": 8760,
+        "valid": 8760
+      },
+      "TOA_SW_DWN": {
+        "present": 8760,
+        "valid": 8760
+      },
+      "SZA": {
+        "present": 8760,
+        "valid": 8760
+      }
+    },
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20220101",
+      "end": "20221231"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        10.181,
+        36.806,
+        54.49
+      ]
+    },
+    "messages": [],
+    "units": {
+      "ALLSKY_SFC_SW_DWN": "Wh/m^2",
+      "TOA_SW_DWN": "Wh/m^2",
+      "SZA": "Degrees"
+    },
+    "sha256": "f98ca51576cf1aebaf81047abc7b79715a8d4eb989b412accb4b37adbc15e0e7"
+  },
+  "Tunis/2023": {
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=ALLSKY_SFC_SW_DWN,TOA_SW_DWN,SZA&community=RE&longitude=10.1815&latitude=36.8065&start=20230101&end=20231231&format=JSON&time-standard=UTC",
+    "retrieved_utc": "2026-12-12T16:38:53+00:00",
+    "server_date": "Sat, 12 Dec 2026 16:38:53 GMT",
+    "status": "complete",
+    "expected": 8760,
+    "counts": {
+      "ALLSKY_SFC_SW_DWN": {
+        "present": 8760,
+        "valid": 8760
+      },
+      "TOA_SW_DWN": {
+        "present": 8760,
+        "valid": 8760
+      },
+      "SZA": {
+        "present": 8760,
+        "valid": 8760
+      }
+    },
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20230101",
+      "end": "20231231"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        10.181,
+        36.806,
+        54.49
+      ]
+    },
+    "messages": [],
+    "units": {
+      "ALLSKY_SFC_SW_DWN": "Wh/m^2",
+      "TOA_SW_DWN": "Wh/m^2",
+      "SZA": "Degrees"
+    },
+    "sha256": "67d29942bc0eaac66ecd44d510643d4086e85e2ec7bb85f6ff7375f69d739b3b"
+  },
+  "Tunis/2024": {
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=ALLSKY_SFC_SW_DWN,TOA_SW_DWN,SZA&community=RE&longitude=10.1815&latitude=36.8065&start=20240101&end=20241231&format=JSON&time-standard=UTC",
+    "retrieved_utc": "2026-12-12T16:38:55+00:00",
+    "server_date": "Sat, 12 Dec 2026 16:38:56 GMT",
+    "status": "complete",
+    "expected": 8784,
+    "counts": {
+      "ALLSKY_SFC_SW_DWN": {
+        "present": 8784,
+        "valid": 8784
+      },
+      "TOA_SW_DWN": {
+        "present": 8784,
+        "valid": 8784
+      },
+      "SZA": {
+        "present": 8784,
+        "valid": 8784
+      }
+    },
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20240101",
+      "end": "20241231"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        10.181,
+        36.806,
+        54.49
+      ]
+    },
+    "messages": [],
+    "units": {
+      "ALLSKY_SFC_SW_DWN": "Wh/m^2",
+      "TOA_SW_DWN": "Wh/m^2",
+      "SZA": "Degrees"
+    },
+    "sha256": "a3cfc692daecdbd62415b66af9e09fd514cd17469de104830c5de72a25b61a19"
+  },
+  "Tozeur/2015": {
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=ALLSKY_SFC_SW_DWN,TOA_SW_DWN,SZA&community=RE&longitude=8.1335&latitude=33.9197&start=20150101&end=20151231&format=JSON&time-standard=UTC",
+    "retrieved_utc": "2026-12-12T16:38:58+00:00",
+    "server_date": "Sat, 12 Dec 2026 16:38:59 GMT",
+    "status": "complete",
+    "expected": 8760,
+    "counts": {
+      "ALLSKY_SFC_SW_DWN": {
+        "present": 8760,
+        "valid": 8760
+      },
+      "TOA_SW_DWN": {
+        "present": 8760,
+        "valid": 8760
+      },
+      "SZA": {
+        "present": 8760,
+        "valid": 8760
+      }
+    },
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20150101",
+      "end": "20151231"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        8.133,
+        33.92,
+        88.15
+      ]
+    },
+    "messages": [],
+    "units": {
+      "ALLSKY_SFC_SW_DWN": "Wh/m^2",
+      "TOA_SW_DWN": "Wh/m^2",
+      "SZA": "Degrees"
+    },
+    "sha256": "ca7231749598809c040f5b6d78d24d014813f379a4fe45ea8766cff7476e86a5"
+  },
+  "Tozeur/2016": {
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=ALLSKY_SFC_SW_DWN,TOA_SW_DWN,SZA&community=RE&longitude=8.1335&latitude=33.9197&start=20160101&end=20161231&format=JSON&time-standard=UTC",
+    "retrieved_utc": "2026-12-12T16:39:01+00:00",
+    "server_date": "Sat, 12 Dec 2026 16:39:01 GMT",
+    "status": "complete",
+    "expected": 8784,
+    "counts": {
+      "ALLSKY_SFC_SW_DWN": {
+        "present": 8784,
+        "valid": 8784
+      },
+      "TOA_SW_DWN": {
+        "present": 8784,
+        "valid": 8784
+      },
+      "SZA": {
+        "present": 8784,
+        "valid": 8784
+      }
+    },
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20160101",
+      "end": "20161231"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        8.133,
+        33.92,
+        88.15
+      ]
+    },
+    "messages": [],
+    "units": {
+      "ALLSKY_SFC_SW_DWN": "Wh/m^2",
+      "TOA_SW_DWN": "Wh/m^2",
+      "SZA": "Degrees"
+    },
+    "sha256": "e015dbe97f167c043fba669c7e3802cf5dcbcf33dc0097fe247f9bdab4c3b22e"
+  },
+  "Tozeur/2017": {
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=ALLSKY_SFC_SW_DWN,TOA_SW_DWN,SZA&community=RE&longitude=8.1335&latitude=33.9197&start=20170101&end=20171231&format=JSON&time-standard=UTC",
+    "retrieved_utc": "2026-12-12T16:39:03+00:00",
+    "server_date": "Sat, 12 Dec 2026 16:39:04 GMT",
+    "status": "complete",
+    "expected": 8760,
+    "counts": {
+      "ALLSKY_SFC_SW_DWN": {
+        "present": 8760,
+        "valid": 8760
+      },
+      "TOA_SW_DWN": {
+        "present": 8760,
+        "valid": 8760
+      },
+      "SZA": {
+        "present": 8760,
+        "valid": 8760
+      }
+    },
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20170101",
+      "end": "20171231"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        8.133,
+        33.92,
+        88.15
+      ]
+    },
+    "messages": [],
+    "units": {
+      "ALLSKY_SFC_SW_DWN": "Wh/m^2",
+      "TOA_SW_DWN": "Wh/m^2",
+      "SZA": "Degrees"
+    },
+    "sha256": "5c92770edfe1dc62d880949d9759195e85b4e8353cc852e16afdff4f773e79be"
+  },
+  "Tozeur/2018": {
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=ALLSKY_SFC_SW_DWN,TOA_SW_DWN,SZA&community=RE&longitude=8.1335&latitude=33.9197&start=20180101&end=20181231&format=JSON&time-standard=UTC",
+    "retrieved_utc": "2026-12-12T16:39:06+00:00",
+    "server_date": "Sat, 12 Dec 2026 16:39:07 GMT",
+    "status": "complete",
+    "expected": 8760,
+    "counts": {
+      "ALLSKY_SFC_SW_DWN": {
+        "present": 8760,
+        "valid": 8760
+      },
+      "TOA_SW_DWN": {
+        "present": 8760,
+        "valid": 8760
+      },
+      "SZA": {
+        "present": 8760,
+        "valid": 8760
+      }
+    },
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20180101",
+      "end": "20181231"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        8.133,
+        33.92,
+        88.15
+      ]
+    },
+    "messages": [],
+    "units": {
+      "ALLSKY_SFC_SW_DWN": "Wh/m^2",
+      "TOA_SW_DWN": "Wh/m^2",
+      "SZA": "Degrees"
+    },
+    "sha256": "1fd4ae3c2ef7e88fcc9966d0d98bde507e23fac3c05101c82ac67769fb6ef01a"
+  },
+  "Tozeur/2019": {
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=ALLSKY_SFC_SW_DWN,TOA_SW_DWN,SZA&community=RE&longitude=8.1335&latitude=33.9197&start=20190101&end=20191231&format=JSON&time-standard=UTC",
+    "retrieved_utc": "2026-12-12T16:39:09+00:00",
+    "server_date": "Sat, 12 Dec 2026 16:39:09 GMT",
+    "status": "complete",
+    "expected": 8760,
+    "counts": {
+      "ALLSKY_SFC_SW_DWN": {
+        "present": 8760,
+        "valid": 8760
+      },
+      "TOA_SW_DWN": {
+        "present": 8760,
+        "valid": 8760
+      },
+      "SZA": {
+        "present": 8760,
+        "valid": 8760
+      }
+    },
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20190101",
+      "end": "20191231"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        8.133,
+        33.92,
+        88.15
+      ]
+    },
+    "messages": [],
+    "units": {
+      "ALLSKY_SFC_SW_DWN": "Wh/m^2",
+      "TOA_SW_DWN": "Wh/m^2",
+      "SZA": "Degrees"
+    },
+    "sha256": "894c2bf5d7594326e0e84309d9647c1cf72f73a73244f0958eba7061894e920d"
+  },
+  "Tozeur/2020": {
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=ALLSKY_SFC_SW_DWN,TOA_SW_DWN,SZA&community=RE&longitude=8.1335&latitude=33.9197&start=20200101&end=20201231&format=JSON&time-standard=UTC",
+    "retrieved_utc": "2026-12-12T16:39:11+00:00",
+    "server_date": "Sat, 12 Dec 2026 16:39:12 GMT",
+    "status": "complete",
+    "expected": 8784,
+    "counts": {
+      "ALLSKY_SFC_SW_DWN": {
+        "present": 8784,
+        "valid": 8784
+      },
+      "TOA_SW_DWN": {
+        "present": 8784,
+        "valid": 8784
+      },
+      "SZA": {
+        "present": 8784,
+        "valid": 8784
+      }
+    },
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20200101",
+      "end": "20201231"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        8.133,
+        33.92,
+        88.15
+      ]
+    },
+    "messages": [],
+    "units": {
+      "ALLSKY_SFC_SW_DWN": "Wh/m^2",
+      "TOA_SW_DWN": "Wh/m^2",
+      "SZA": "Degrees"
+    },
+    "sha256": "3b292c44ec0e68d5bba1742f878dcc611de8bc39840e7465e296ef074be96a60"
+  },
+  "Tozeur/2021": {
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=ALLSKY_SFC_SW_DWN,TOA_SW_DWN,SZA&community=RE&longitude=8.1335&latitude=33.9197&start=20210101&end=20211231&format=JSON&time-standard=UTC",
+    "retrieved_utc": "2026-12-12T16:39:14+00:00",
+    "server_date": "Sat, 12 Dec 2026 16:39:14 GMT",
+    "status": "complete",
+    "expected": 8760,
+    "counts": {
+      "ALLSKY_SFC_SW_DWN": {
+        "present": 8760,
+        "valid": 8760
+      },
+      "TOA_SW_DWN": {
+        "present": 8760,
+        "valid": 8760
+      },
+      "SZA": {
+        "present": 8760,
+        "valid": 8760
+      }
+    },
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20210101",
+      "end": "20211231"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        8.133,
+        33.92,
+        88.15
+      ]
+    },
+    "messages": [],
+    "units": {
+      "ALLSKY_SFC_SW_DWN": "Wh/m^2",
+      "TOA_SW_DWN": "Wh/m^2",
+      "SZA": "Degrees"
+    },
+    "sha256": "b8c865795143f4e95150060e93c9765e31cfd50adc4a6aaab776c85e14188766"
+  },
+  "Tozeur/2022": {
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=ALLSKY_SFC_SW_DWN,TOA_SW_DWN,SZA&community=RE&longitude=8.1335&latitude=33.9197&start=20220101&end=20221231&format=JSON&time-standard=UTC",
+    "retrieved_utc": "2026-12-12T16:39:17+00:00",
+    "server_date": "Sat, 12 Dec 2026 16:39:17 GMT",
+    "status": "complete",
+    "expected": 8760,
+    "counts": {
+      "ALLSKY_SFC_SW_DWN": {
+        "present": 8760,
+        "valid": 8760
+      },
+      "TOA_SW_DWN": {
+        "present": 8760,
+        "valid": 8760
+      },
+      "SZA": {
+        "present": 8760,
+        "valid": 8760
+      }
+    },
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20220101",
+      "end": "20221231"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        8.133,
+        33.92,
+        88.15
+      ]
+    },
+    "messages": [],
+    "units": {
+      "ALLSKY_SFC_SW_DWN": "Wh/m^2",
+      "TOA_SW_DWN": "Wh/m^2",
+      "SZA": "Degrees"
+    },
+    "sha256": "232073090dff43d2b881fdc8cc0a5f41082f0fecf85870d07237571484e4d6f9"
+  },
+  "Tozeur/2023": {
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=ALLSKY_SFC_SW_DWN,TOA_SW_DWN,SZA&community=RE&longitude=8.1335&latitude=33.9197&start=20230101&end=20231231&format=JSON&time-standard=UTC",
+    "retrieved_utc": "2026-12-12T16:39:18+00:00",
+    "server_date": "Sat, 12 Dec 2026 16:39:20 GMT",
+    "status": "complete",
+    "expected": 8760,
+    "counts": {
+      "ALLSKY_SFC_SW_DWN": {
+        "present": 8760,
+        "valid": 8760
+      },
+      "TOA_SW_DWN": {
+        "present": 8760,
+        "valid": 8760
+      },
+      "SZA": {
+        "present": 8760,
+        "valid": 8760
+      }
+    },
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20230101",
+      "end": "20231231"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        8.133,
+        33.92,
+        88.15
+      ]
+    },
+    "messages": [],
+    "units": {
+      "ALLSKY_SFC_SW_DWN": "Wh/m^2",
+      "TOA_SW_DWN": "Wh/m^2",
+      "SZA": "Degrees"
+    },
+    "sha256": "b7e9b04b1525e22a6c40fc16f34d2435c16b991ecb594a72d08891da8df97a22"
+  },
+  "Tozeur/2024": {
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=ALLSKY_SFC_SW_DWN,TOA_SW_DWN,SZA&community=RE&longitude=8.1335&latitude=33.9197&start=20240101&end=20241231&format=JSON&time-standard=UTC",
+    "retrieved_utc": "2026-12-12T16:39:21+00:00",
+    "server_date": "Sat, 12 Dec 2026 16:39:22 GMT",
+    "status": "complete",
+    "expected": 8784,
+    "counts": {
+      "ALLSKY_SFC_SW_DWN": {
+        "present": 8784,
+        "valid": 8784
+      },
+      "TOA_SW_DWN": {
+        "present": 8784,
+        "valid": 8784
+      },
+      "SZA": {
+        "present": 8784,
+        "valid": 8784
+      }
+    },
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20240101",
+      "end": "20241231"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        8.133,
+        33.92,
+        88.15
+      ]
+    },
+    "messages": [],
+    "units": {
+      "ALLSKY_SFC_SW_DWN": "Wh/m^2",
+      "TOA_SW_DWN": "Wh/m^2",
+      "SZA": "Degrees"
+    },
+    "sha256": "6a0c13646cd9ec834dc0a4c5cc6a113bee03e6178368e72be44c1e7cf28d3201"
+  },
+  "Seoul/2015": {
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=ALLSKY_SFC_SW_DWN,TOA_SW_DWN,SZA&community=RE&longitude=126.9780&latitude=37.5665&start=20150101&end=20151231&format=JSON&time-standard=UTC",
+    "retrieved_utc": "2026-12-12T16:39:24+00:00",
+    "server_date": "Sat, 12 Dec 2026 16:39:25 GMT",
+    "status": "complete",
+    "expected": 8760,
+    "counts": {
+      "ALLSKY_SFC_SW_DWN": {
+        "present": 8760,
+        "valid": 8760
+      },
+      "TOA_SW_DWN": {
+        "present": 8760,
+        "valid": 8760
+      },
+      "SZA": {
+        "present": 8760,
+        "valid": 8760
+      }
+    },
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20150101",
+      "end": "20151231"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        126.978,
+        37.566,
+        73.25
+      ]
+    },
+    "messages": [],
+    "units": {
+      "ALLSKY_SFC_SW_DWN": "Wh/m^2",
+      "TOA_SW_DWN": "Wh/m^2",
+      "SZA": "Degrees"
+    },
+    "sha256": "92877f44a367e331bcf0c1719a0d3299297767212539f7a6c875223be8b265b9"
+  },
+  "Seoul/2016": {
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=ALLSKY_SFC_SW_DWN,TOA_SW_DWN,SZA&community=RE&longitude=126.9780&latitude=37.5665&start=20160101&end=20161231&format=JSON&time-standard=UTC",
+    "retrieved_utc": "2026-12-12T16:39:27+00:00",
+    "server_date": "Sat, 12 Dec 2026 16:39:27 GMT",
+    "status": "complete",
+    "expected": 8784,
+    "counts": {
+      "ALLSKY_SFC_SW_DWN": {
+        "present": 8784,
+        "valid": 8784
+      },
+      "TOA_SW_DWN": {
+        "present": 8784,
+        "valid": 8784
+      },
+      "SZA": {
+        "present": 8784,
+        "valid": 8784
+      }
+    },
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20160101",
+      "end": "20161231"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        126.978,
+        37.566,
+        73.25
+      ]
+    },
+    "messages": [],
+    "units": {
+      "ALLSKY_SFC_SW_DWN": "Wh/m^2",
+      "TOA_SW_DWN": "Wh/m^2",
+      "SZA": "Degrees"
+    },
+    "sha256": "0389d326cdd62b0e94c0409a525b65164e5bd99a51bd6c94f24395e72c3ab25e"
+  },
+  "Seoul/2017": {
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=ALLSKY_SFC_SW_DWN,TOA_SW_DWN,SZA&community=RE&longitude=126.9780&latitude=37.5665&start=20170101&end=20171231&format=JSON&time-standard=UTC",
+    "retrieved_utc": "2026-12-12T16:39:29+00:00",
+    "server_date": "Sat, 12 Dec 2026 16:39:30 GMT",
+    "status": "complete",
+    "expected": 8760,
+    "counts": {
+      "ALLSKY_SFC_SW_DWN": {
+        "present": 8760,
+        "valid": 8760
+      },
+      "TOA_SW_DWN": {
+        "present": 8760,
+        "valid": 8760
+      },
+      "SZA": {
+        "present": 8760,
+        "valid": 8760
+      }
+    },
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20170101",
+      "end": "20171231"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        126.978,
+        37.566,
+        73.25
+      ]
+    },
+    "messages": [],
+    "units": {
+      "ALLSKY_SFC_SW_DWN": "Wh/m^2",
+      "TOA_SW_DWN": "Wh/m^2",
+      "SZA": "Degrees"
+    },
+    "sha256": "eda8387eaf1210f0891d6aec6e91ccf434e3e025925f10b550f3659fef4818da"
+  },
+  "Seoul/2018": {
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=ALLSKY_SFC_SW_DWN,TOA_SW_DWN,SZA&community=RE&longitude=126.9780&latitude=37.5665&start=20180101&end=20181231&format=JSON&time-standard=UTC",
+    "retrieved_utc": "2026-12-12T16:39:32+00:00",
+    "server_date": "Sat, 12 Dec 2026 16:39:32 GMT",
+    "status": "complete",
+    "expected": 8760,
+    "counts": {
+      "ALLSKY_SFC_SW_DWN": {
+        "present": 8760,
+        "valid": 8760
+      },
+      "TOA_SW_DWN": {
+        "present": 8760,
+        "valid": 8760
+      },
+      "SZA": {
+        "present": 8760,
+        "valid": 8760
+      }
+    },
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20180101",
+      "end": "20181231"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        126.978,
+        37.566,
+        73.25
+      ]
+    },
+    "messages": [],
+    "units": {
+      "ALLSKY_SFC_SW_DWN": "Wh/m^2",
+      "TOA_SW_DWN": "Wh/m^2",
+      "SZA": "Degrees"
+    },
+    "sha256": "4ae7815e1704e4c96d5ed52da9d55a07bd2bebb6104ee9c4848e97f93d402f20"
+  },
+  "Seoul/2019": {
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=ALLSKY_SFC_SW_DWN,TOA_SW_DWN,SZA&community=RE&longitude=126.9780&latitude=37.5665&start=20190101&end=20191231&format=JSON&time-standard=UTC",
+    "retrieved_utc": "2026-12-12T16:39:34+00:00",
+    "server_date": "Sat, 12 Dec 2026 16:39:35 GMT",
+    "status": "complete",
+    "expected": 8760,
+    "counts": {
+      "ALLSKY_SFC_SW_DWN": {
+        "present": 8760,
+        "valid": 8760
+      },
+      "TOA_SW_DWN": {
+        "present": 8760,
+        "valid": 8760
+      },
+      "SZA": {
+        "present": 8760,
+        "valid": 8760
+      }
+    },
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20190101",
+      "end": "20191231"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        126.978,
+        37.566,
+        73.25
+      ]
+    },
+    "messages": [],
+    "units": {
+      "ALLSKY_SFC_SW_DWN": "Wh/m^2",
+      "TOA_SW_DWN": "Wh/m^2",
+      "SZA": "Degrees"
+    },
+    "sha256": "3dc54445ca59b216eca85e4b452286c4a6692167deb958dccf5400737e84d48d"
+  },
+  "Seoul/2020": {
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=ALLSKY_SFC_SW_DWN,TOA_SW_DWN,SZA&community=RE&longitude=126.9780&latitude=37.5665&start=20200101&end=20201231&format=JSON&time-standard=UTC",
+    "retrieved_utc": "2026-12-12T16:39:37+00:00",
+    "server_date": "Sat, 12 Dec 2026 16:39:37 GMT",
+    "status": "complete",
+    "expected": 8784,
+    "counts": {
+      "ALLSKY_SFC_SW_DWN": {
+        "present": 8784,
+        "valid": 8784
+      },
+      "TOA_SW_DWN": {
+        "present": 8784,
+        "valid": 8784
+      },
+      "SZA": {
+        "present": 8784,
+        "valid": 8784
+      }
+    },
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20200101",
+      "end": "20201231"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        126.978,
+        37.566,
+        73.25
+      ]
+    },
+    "messages": [],
+    "units": {
+      "ALLSKY_SFC_SW_DWN": "Wh/m^2",
+      "TOA_SW_DWN": "Wh/m^2",
+      "SZA": "Degrees"
+    },
+    "sha256": "fb508f77ebd927776d2697ddb12a42e08f81692be42531c9455767f30b57c14b"
+  },
+  "Seoul/2021": {
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=ALLSKY_SFC_SW_DWN,TOA_SW_DWN,SZA&community=RE&longitude=126.9780&latitude=37.5665&start=20210101&end=20211231&format=JSON&time-standard=UTC",
+    "retrieved_utc": "2026-12-12T16:39:39+00:00",
+    "server_date": "Sat, 12 Dec 2026 16:39:39 GMT",
+    "status": "complete",
+    "expected": 8760,
+    "counts": {
+      "ALLSKY_SFC_SW_DWN": {
+        "present": 8760,
+        "valid": 8760
+      },
+      "TOA_SW_DWN": {
+        "present": 8760,
+        "valid": 8760
+      },
+      "SZA": {
+        "present": 8760,
+        "valid": 8760
+      }
+    },
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20210101",
+      "end": "20211231"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        126.978,
+        37.566,
+        73.25
+      ]
+    },
+    "messages": [],
+    "units": {
+      "ALLSKY_SFC_SW_DWN": "Wh/m^2",
+      "TOA_SW_DWN": "Wh/m^2",
+      "SZA": "Degrees"
+    },
+    "sha256": "16e4460755e05ddf876e18760efc295bf0b4547152177b1e4e53972a8c92400b"
+  },
+  "Seoul/2022": {
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=ALLSKY_SFC_SW_DWN,TOA_SW_DWN,SZA&community=RE&longitude=126.9780&latitude=37.5665&start=20220101&end=20221231&format=JSON&time-standard=UTC",
+    "retrieved_utc": "2026-12-12T16:39:41+00:00",
+    "server_date": "Sat, 12 Dec 2026 16:39:42 GMT",
+    "status": "complete",
+    "expected": 8760,
+    "counts": {
+      "ALLSKY_SFC_SW_DWN": {
+        "present": 8760,
+        "valid": 8760
+      },
+      "TOA_SW_DWN": {
+        "present": 8760,
+        "valid": 8760
+      },
+      "SZA": {
+        "present": 8760,
+        "valid": 8760
+      }
+    },
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20220101",
+      "end": "20221231"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        126.978,
+        37.566,
+        73.25
+      ]
+    },
+    "messages": [],
+    "units": {
+      "ALLSKY_SFC_SW_DWN": "Wh/m^2",
+      "TOA_SW_DWN": "Wh/m^2",
+      "SZA": "Degrees"
+    },
+    "sha256": "9cd793763fec076e8eb93d0170ccefe8f88ab5b2dc32279aa24fec65bd51934a"
+  },
+  "Seoul/2023": {
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=ALLSKY_SFC_SW_DWN,TOA_SW_DWN,SZA&community=RE&longitude=126.9780&latitude=37.5665&start=20230101&end=20231231&format=JSON&time-standard=UTC",
+    "retrieved_utc": "2026-12-12T16:39:43+00:00",
+    "server_date": "Sat, 12 Dec 2026 16:39:44 GMT",
+    "status": "complete",
+    "expected": 8760,
+    "counts": {
+      "ALLSKY_SFC_SW_DWN": {
+        "present": 8760,
+        "valid": 8760
+      },
+      "TOA_SW_DWN": {
+        "present": 8760,
+        "valid": 8760
+      },
+      "SZA": {
+        "present": 8760,
+        "valid": 8760
+      }
+    },
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20230101",
+      "end": "20231231"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        126.978,
+        37.566,
+        73.25
+      ]
+    },
+    "messages": [],
+    "units": {
+      "ALLSKY_SFC_SW_DWN": "Wh/m^2",
+      "TOA_SW_DWN": "Wh/m^2",
+      "SZA": "Degrees"
+    },
+    "sha256": "7859e4e3a598ed2d5ad2fb73ef0a6ec022eeb8ff8978f6bb45cd2ff25c9581a9"
+  },
+  "Seoul/2024": {
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=ALLSKY_SFC_SW_DWN,TOA_SW_DWN,SZA&community=RE&longitude=126.9780&latitude=37.5665&start=20240101&end=20241231&format=JSON&time-standard=UTC",
+    "retrieved_utc": "2026-12-12T16:39:46+00:00",
+    "server_date": "Sat, 12 Dec 2026 16:39:46 GMT",
+    "status": "complete",
+    "expected": 8784,
+    "counts": {
+      "ALLSKY_SFC_SW_DWN": {
+        "present": 8784,
+        "valid": 8784
+      },
+      "TOA_SW_DWN": {
+        "present": 8784,
+        "valid": 8784
+      },
+      "SZA": {
+        "present": 8784,
+        "valid": 8784
+      }
+    },
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20240101",
+      "end": "20241231"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        126.978,
+        37.566,
+        73.25
+      ]
+    },
+    "messages": [],
+    "units": {
+      "ALLSKY_SFC_SW_DWN": "Wh/m^2",
+      "TOA_SW_DWN": "Wh/m^2",
+      "SZA": "Degrees"
+    },
+    "sha256": "21ca4f5ab4d14aec3026d2f15a8987d95c59781cba85efe47e1223e21eb9e2fe"
+  },
+  "Daegu/2015": {
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=ALLSKY_SFC_SW_DWN,TOA_SW_DWN,SZA&community=RE&longitude=128.6014&latitude=35.8714&start=20150101&end=20151231&format=JSON&time-standard=UTC",
+    "retrieved_utc": "2026-12-12T16:39:49+00:00",
+    "server_date": "Sat, 12 Dec 2026 16:39:49 GMT",
+    "status": "complete",
+    "expected": 8760,
+    "counts": {
+      "ALLSKY_SFC_SW_DWN": {
+        "present": 8760,
+        "valid": 8760
+      },
+      "TOA_SW_DWN": {
+        "present": 8760,
+        "valid": 8760
+      },
+      "SZA": {
+        "present": 8760,
+        "valid": 8760
+      }
+    },
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20150101",
+      "end": "20151231"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        128.601,
+        35.871,
+        241.05
+      ]
+    },
+    "messages": [],
+    "units": {
+      "ALLSKY_SFC_SW_DWN": "Wh/m^2",
+      "TOA_SW_DWN": "Wh/m^2",
+      "SZA": "Degrees"
+    },
+    "sha256": "06186b0d857038952d70970b3e58b87aa9fbd4708c3a3925a1fcb49b3b9c5cd7"
+  },
+  "Daegu/2016": {
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=ALLSKY_SFC_SW_DWN,TOA_SW_DWN,SZA&community=RE&longitude=128.6014&latitude=35.8714&start=20160101&end=20161231&format=JSON&time-standard=UTC",
+    "retrieved_utc": "2026-12-12T16:39:51+00:00",
+    "server_date": "Sat, 12 Dec 2026 16:39:52 GMT",
+    "status": "complete",
+    "expected": 8784,
+    "counts": {
+      "ALLSKY_SFC_SW_DWN": {
+        "present": 8784,
+        "valid": 8784
+      },
+      "TOA_SW_DWN": {
+        "present": 8784,
+        "valid": 8784
+      },
+      "SZA": {
+        "present": 8784,
+        "valid": 8784
+      }
+    },
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20160101",
+      "end": "20161231"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        128.601,
+        35.871,
+        241.05
+      ]
+    },
+    "messages": [],
+    "units": {
+      "ALLSKY_SFC_SW_DWN": "Wh/m^2",
+      "TOA_SW_DWN": "Wh/m^2",
+      "SZA": "Degrees"
+    },
+    "sha256": "47fb52d58adccbfed928a318a426c3aa6ef3d3f81206780e9481735899126f65"
+  },
+  "Daegu/2017": {
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=ALLSKY_SFC_SW_DWN,TOA_SW_DWN,SZA&community=RE&longitude=128.6014&latitude=35.8714&start=20170101&end=20171231&format=JSON&time-standard=UTC",
+    "retrieved_utc": "2026-12-12T16:39:54+00:00",
+    "server_date": "Sat, 12 Dec 2026 16:39:55 GMT",
+    "status": "complete",
+    "expected": 8760,
+    "counts": {
+      "ALLSKY_SFC_SW_DWN": {
+        "present": 8760,
+        "valid": 8760
+      },
+      "TOA_SW_DWN": {
+        "present": 8760,
+        "valid": 8760
+      },
+      "SZA": {
+        "present": 8760,
+        "valid": 8760
+      }
+    },
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20170101",
+      "end": "20171231"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        128.601,
+        35.871,
+        241.05
+      ]
+    },
+    "messages": [],
+    "units": {
+      "ALLSKY_SFC_SW_DWN": "Wh/m^2",
+      "TOA_SW_DWN": "Wh/m^2",
+      "SZA": "Degrees"
+    },
+    "sha256": "3e0da966ab59593374b342465eb1674065d231de5f005786a1cdc0a829df0b21"
+  },
+  "Daegu/2018": {
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=ALLSKY_SFC_SW_DWN,TOA_SW_DWN,SZA&community=RE&longitude=128.6014&latitude=35.8714&start=20180101&end=20181231&format=JSON&time-standard=UTC",
+    "retrieved_utc": "2026-12-12T16:39:57+00:00",
+    "server_date": "Sat, 12 Dec 2026 16:39:57 GMT",
+    "status": "complete",
+    "expected": 8760,
+    "counts": {
+      "ALLSKY_SFC_SW_DWN": {
+        "present": 8760,
+        "valid": 8760
+      },
+      "TOA_SW_DWN": {
+        "present": 8760,
+        "valid": 8760
+      },
+      "SZA": {
+        "present": 8760,
+        "valid": 8760
+      }
+    },
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20180101",
+      "end": "20181231"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        128.601,
+        35.871,
+        241.05
+      ]
+    },
+    "messages": [],
+    "units": {
+      "ALLSKY_SFC_SW_DWN": "Wh/m^2",
+      "TOA_SW_DWN": "Wh/m^2",
+      "SZA": "Degrees"
+    },
+    "sha256": "c91c02898479f0ff1d3214432f24dc2fda502c4f766499a688c4a2cf25cefe08"
+  },
+  "Daegu/2019": {
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=ALLSKY_SFC_SW_DWN,TOA_SW_DWN,SZA&community=RE&longitude=128.6014&latitude=35.8714&start=20190101&end=20191231&format=JSON&time-standard=UTC",
+    "retrieved_utc": "2026-12-12T16:39:58+00:00",
+    "server_date": "Sat, 12 Dec 2026 16:39:59 GMT",
+    "status": "complete",
+    "expected": 8760,
+    "counts": {
+      "ALLSKY_SFC_SW_DWN": {
+        "present": 8760,
+        "valid": 8760
+      },
+      "TOA_SW_DWN": {
+        "present": 8760,
+        "valid": 8760
+      },
+      "SZA": {
+        "present": 8760,
+        "valid": 8760
+      }
+    },
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20190101",
+      "end": "20191231"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        128.601,
+        35.871,
+        241.05
+      ]
+    },
+    "messages": [],
+    "units": {
+      "ALLSKY_SFC_SW_DWN": "Wh/m^2",
+      "TOA_SW_DWN": "Wh/m^2",
+      "SZA": "Degrees"
+    },
+    "sha256": "59d3609ea9ad88d047bea73a1c4fe5ebdbd9a87655e1a22f5e0cdcec38e76703"
+  },
+  "Daegu/2020": {
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=ALLSKY_SFC_SW_DWN,TOA_SW_DWN,SZA&community=RE&longitude=128.6014&latitude=35.8714&start=20200101&end=20201231&format=JSON&time-standard=UTC",
+    "retrieved_utc": "2026-12-12T16:40:01+00:00",
+    "server_date": "Sat, 12 Dec 2026 16:40:01 GMT",
+    "status": "complete",
+    "expected": 8784,
+    "counts": {
+      "ALLSKY_SFC_SW_DWN": {
+        "present": 8784,
+        "valid": 8784
+      },
+      "TOA_SW_DWN": {
+        "present": 8784,
+        "valid": 8784
+      },
+      "SZA": {
+        "present": 8784,
+        "valid": 8784
+      }
+    },
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20200101",
+      "end": "20201231"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        128.601,
+        35.871,
+        241.05
+      ]
+    },
+    "messages": [],
+    "units": {
+      "ALLSKY_SFC_SW_DWN": "Wh/m^2",
+      "TOA_SW_DWN": "Wh/m^2",
+      "SZA": "Degrees"
+    },
+    "sha256": "970f0105fcb2df389511c78f3d96f47a88dbbc947cd9e3e21305531a3b7d6e49"
+  },
+  "Daegu/2021": {
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=ALLSKY_SFC_SW_DWN,TOA_SW_DWN,SZA&community=RE&longitude=128.6014&latitude=35.8714&start=20210101&end=20211231&format=JSON&time-standard=UTC",
+    "retrieved_utc": "2026-12-12T16:40:03+00:00",
+    "server_date": "Sat, 12 Dec 2026 16:40:04 GMT",
+    "status": "complete",
+    "expected": 8760,
+    "counts": {
+      "ALLSKY_SFC_SW_DWN": {
+        "present": 8760,
+        "valid": 8760
+      },
+      "TOA_SW_DWN": {
+        "present": 8760,
+        "valid": 8760
+      },
+      "SZA": {
+        "present": 8760,
+        "valid": 8760
+      }
+    },
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20210101",
+      "end": "20211231"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        128.601,
+        35.871,
+        241.05
+      ]
+    },
+    "messages": [],
+    "units": {
+      "ALLSKY_SFC_SW_DWN": "Wh/m^2",
+      "TOA_SW_DWN": "Wh/m^2",
+      "SZA": "Degrees"
+    },
+    "sha256": "24c4978516c849fa29baaec41acfc7bcdc95d85bff66817256360030fce10794"
+  },
+  "Daegu/2022": {
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=ALLSKY_SFC_SW_DWN,TOA_SW_DWN,SZA&community=RE&longitude=128.6014&latitude=35.8714&start=20220101&end=20221231&format=JSON&time-standard=UTC",
+    "retrieved_utc": "2026-12-12T16:40:06+00:00",
+    "server_date": "Sat, 12 Dec 2026 16:40:06 GMT",
+    "status": "complete",
+    "expected": 8760,
+    "counts": {
+      "ALLSKY_SFC_SW_DWN": {
+        "present": 8760,
+        "valid": 8760
+      },
+      "TOA_SW_DWN": {
+        "present": 8760,
+        "valid": 8760
+      },
+      "SZA": {
+        "present": 8760,
+        "valid": 8760
+      }
+    },
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20220101",
+      "end": "20221231"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        128.601,
+        35.871,
+        241.05
+      ]
+    },
+    "messages": [],
+    "units": {
+      "ALLSKY_SFC_SW_DWN": "Wh/m^2",
+      "TOA_SW_DWN": "Wh/m^2",
+      "SZA": "Degrees"
+    },
+    "sha256": "fc7a744b3cb0925730b4abb9714168cce5d6a1cfbfc37c81d3822d552ece0012"
+  },
+  "Daegu/2023": {
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=ALLSKY_SFC_SW_DWN,TOA_SW_DWN,SZA&community=RE&longitude=128.6014&latitude=35.8714&start=20230101&end=20231231&format=JSON&time-standard=UTC",
+    "retrieved_utc": "2026-12-12T16:40:08+00:00",
+    "server_date": "Sat, 12 Dec 2026 16:40:09 GMT",
+    "status": "complete",
+    "expected": 8760,
+    "counts": {
+      "ALLSKY_SFC_SW_DWN": {
+        "present": 8760,
+        "valid": 8760
+      },
+      "TOA_SW_DWN": {
+        "present": 8760,
+        "valid": 8760
+      },
+      "SZA": {
+        "present": 8760,
+        "valid": 8760
+      }
+    },
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20230101",
+      "end": "20231231"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        128.601,
+        35.871,
+        241.05
+      ]
+    },
+    "messages": [],
+    "units": {
+      "ALLSKY_SFC_SW_DWN": "Wh/m^2",
+      "TOA_SW_DWN": "Wh/m^2",
+      "SZA": "Degrees"
+    },
+    "sha256": "3deeef07993013aa5ff5573c664dbf8025251b41dbb201ba5196c7e8523cbd79"
+  },
+  "Daegu/2024": {
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=ALLSKY_SFC_SW_DWN,TOA_SW_DWN,SZA&community=RE&longitude=128.6014&latitude=35.8714&start=20240101&end=20241231&format=JSON&time-standard=UTC",
+    "retrieved_utc": "2026-12-12T16:40:11+00:00",
+    "server_date": "Sat, 12 Dec 2026 16:40:11 GMT",
+    "status": "complete",
+    "expected": 8784,
+    "counts": {
+      "ALLSKY_SFC_SW_DWN": {
+        "present": 8784,
+        "valid": 8784
+      },
+      "TOA_SW_DWN": {
+        "present": 8784,
+        "valid": 8784
+      },
+      "SZA": {
+        "present": 8784,
+        "valid": 8784
+      }
+    },
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20240101",
+      "end": "20241231"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        128.601,
+        35.871,
+        241.05
+      ]
+    },
+    "messages": [],
+    "units": {
+      "ALLSKY_SFC_SW_DWN": "Wh/m^2",
+      "TOA_SW_DWN": "Wh/m^2",
+      "SZA": "Degrees"
+    },
+    "sha256": "5c383b7c3f73fad09cb1580751af24439660739909fb5d305392c487c2164643"
+  }
+}
