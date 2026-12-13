@@ -1,0 +1,10 @@
+# Preserve the reference checkout's byte-level experiment hashes.
+*.py text eol=lf
+*.md text eol=lf
+reports/**/*.csv text eol=crlf
+reports/*.csv text eol=crlf
+reports/controlled/*.json text eol=crlf
+reports/archive/manifest.json text eol=lf
+reports/freeze/*.json text eol=lf
+*.gz binary
+*.png binary

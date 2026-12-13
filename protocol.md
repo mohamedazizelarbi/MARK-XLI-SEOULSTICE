@@ -4,6 +4,8 @@ Mohamed Aziz El Arbi · ESEN · Phase 01 protocol v1 · 12 December 2026
 
 **[2022 baseline scores](reports/baselines/README.md) are available. Transfer results remain pending.** This is a retrospective test of a simulated shortage of local training data. The primary question is whether adding 2015–2020 Korean examples to 2021 Tunisian examples lowers daylight mean absolute error (MAE) in Tunis and Tozeur. We expect lower error for C than B. Harm and inconclusive differences are equally reportable. Swapping countries is a separate secondary study.
 
+**Amendment · 13 December 2026.** The [supplement](supplement.md) fixes the follow-up comparisons prompted by development results. The [2022 transfer scores](reports/comparison/README.md) are validation only. Final test results remain pending. The primary contrast and selection procedure are unchanged.
+
 ## Data and forecast clock
 
 | Site | Latitude | Longitude | Civil display and calendar features |

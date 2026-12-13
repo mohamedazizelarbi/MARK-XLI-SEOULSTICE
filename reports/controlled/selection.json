@@ -1,0 +1,38 @@
+{
+  "chosen": {
+    "hybrid": [
+      25,
+      3
+    ],
+    "pretrain": [
+      25,
+      0
+    ],
+    "adaptive": [
+      0,
+      3
+    ]
+  },
+  "hashes": {
+    "features.parquet": "ef1363369f414b343884e61286822f54d790361deb26b7301c88ebfa066b0471",
+    "design.md": "d947dfcfd64fbd88aa27eb780f5b603e28ff3893a025fe9aa7feea97dcb993d3",
+    "ranking.csv": "690e06ec6db987fcab77b4ec81f3be4598f09b7ccd6e41ae59d9996515c7cc0a",
+    "fold_scores.csv": "9fe0bbc356b82bfc7b39a837dde71399162553384a29e233174b9c01a1dbaa73",
+    "controlled.py": "59df3c745c4475ac9b42fb0f5e399193b7da573ccffdac76f1aab17d6614c250",
+    "train.py": "1c103f0b884a5edb30ad9ccb3471a3edfdb03b26bc31a3683c8d77bd96d63ed5",
+    "features.py": "743ffc5ad1ee1acc981fbf909cee183cf8dd8f9572e7eb6fe6be730f9c9aeb16",
+    "scarcity.py": "bc9735bf19dfcfddbcb1b1709ec8708ec6c3eba671b38bc6c31140a03076cf95",
+    "validation_margins.py": "e0d949d907cef0f26737ff720de6c1cee23e5a61c7db17bc01e994df9c7d272b"
+  },
+  "params": {
+    "objective": "reg:squarederror",
+    "random_state": 42,
+    "n_jobs": 1,
+    "tree_method": "hist",
+    "max_depth": 3,
+    "learning_rate": 0.05,
+    "n_estimators": 200,
+    "subsample": 1.0,
+    "colsample_bytree": 1.0
+  }
+}

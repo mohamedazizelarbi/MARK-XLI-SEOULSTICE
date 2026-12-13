@@ -1,0 +1,11 @@
+# Exploratory extension · Korean pretraining under limited Tunisian history
+
+Recorded before fitting the extension, after seeing the first 2022 comparison. This is a local side study. Leave the original protocol and 2023–2024 evaluation unchanged.
+
+**Question.** Does starting with Korean trees improve on a Tunisian model of equal size when the local archive is short? Focus on the final one and three months of 2021, and show six and twelve months for context. Use identical 2022 Tunis and Tozeur validation keys and equal-site MAE. Also report RMSE, both sites and smart persistence. The relative gain denominator is the 200-tree local model for the same window.
+
+- Use Phase 08 XGBoost settings and 12 predictors. Require all three prior hours and the label within the training window. The overseas source is always both Korean sites in 2015–2020. Use no simultaneous overseas observations.
+- Fit 200 local trees as reference. For transfer fit 100 Korean trees then add 100 trees using local data only. The Korean trees remain fixed. Use 100 local trees as a check on the number of local rounds. Compare ordinary 200-tree pooling and 200-tree pooling with each country given half the total training weight, keeping mean weight one. Retain unmodified forecasts, including negatives.
+- Evaluate all contiguous calendar-month windows of each length within 2021 to check season sensitivity. The final window ends at 2022-01-01 UTC. Earlier windows simulate a fixed historical sample with a gap before validation. Use recent completed local observations at prediction time for every method. Windows overlap and share the same validation year.
+- For the final windows estimate paired 95% intervals for local MAE minus transfer MAE with 2,000 seven-day and fourteen-day moving-block draws, seed 42. Report all results. Do not select a configuration with these intervals.
+- Treat a short-history result as worth separate confirmation if it beats the 200-tree local model at both sites in the final window and in a majority of windows by equal-site MAE. Also check against 100 local trees and smart persistence before claiming a practical advantage. This screen is descriptive. Any future confirmation needs independent data and a fixed plan.

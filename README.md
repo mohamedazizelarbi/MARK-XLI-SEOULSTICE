@@ -20,6 +20,15 @@ This study asks whether six years of Korean irradiance history help a model trai
 
 The [protocol](protocol.md) specifies the forecast clock, information available at issue time, comparisons and uncertainty analysis. The [roadmap](Project_A_Solar_Forecasting.md) tracks implementation.
 
+## Exploratory transfer analyses
+
+The [dated supplementary plan](supplement.md) separates the follow-up questions from the original comparison. No 2023–2024 forecast results are reported.
+
+- [Limited local history](reports/scarcity/README.md) and a [fixed three-year source replay](reports/scarcity/historical_replay.csv) examine the effect of shorter training windows.
+- [Controlled pretraining](reports/controlled/README.md) reached 24.58 W/m² on 2022 validation with 25 Korean and 175 Tunisian trees. Its lead over the previous 100/100 split was inconclusive.
+- [Seasonal replay](reports/seasonal_transfer/README.md) found lower hybrid MAE than expanding local history in all six springs, with three wins on RMSE.
+- [Cloud diagnostics](reports/spring/README.md) locate most of the net spring advantage in steady heavy cloud. Smart persistence slightly outperformed the hybrid in that subgroup.
+
 ## Data and checks
 
 The [NASA POWER hourly service](https://power.larc.nasa.gov/docs/services/api/temporal/hourly/) supplied 350,688 site-hours across 40 annual files. All expected hours were present. Of these, 162,709 meet the common daylight and history rules before run-specific restrictions. Separate daily downloads reproduced all 17 readings flagged for review. The study retains them.
@@ -52,6 +61,14 @@ python src/baselines.py
 python src/features.py
 python src/train.py
 python src/validation_margins.py
+python src/scarcity.py
+python src/plot_scarcity.py
+python src/historical_replay.py
+python src/controlled.py
+python src/evaluate_controlled.py
+python src/seasonal_transfer.py
+python src/spring_cloud.py --fetch
+python src/spring.py
 python -m pytest -q
 ```
 

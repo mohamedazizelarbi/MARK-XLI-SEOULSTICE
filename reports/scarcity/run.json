@@ -1,0 +1,35 @@
+{
+  "settings": {
+    "objective": "reg:squarederror",
+    "random_state": 42,
+    "n_jobs": 1,
+    "tree_method": "hist",
+    "max_depth": 3,
+    "learning_rate": 0.05,
+    "n_estimators": 200,
+    "subsample": 1.0,
+    "colsample_bytree": 1.0
+  },
+  "source_rows": 48828,
+  "validation_rows": 8128,
+  "features": [
+    "latest",
+    "previous",
+    "oldest",
+    "change",
+    "mean_3h",
+    "fraction",
+    "low_sun",
+    "elevation",
+    "hour_sin",
+    "hour_cos",
+    "day_sin",
+    "day_cos"
+  ],
+  "hashes": {
+    "features.parquet": "ef1363369f414b343884e61286822f54d790361deb26b7301c88ebfa066b0471",
+    "validation.csv": "91b0d35e074ec1d9255bdec58afc8de65890d75a4dba36f79bf4528e12b4f8dc",
+    "design.md": "bb682583c715bee854951680ff776dda61bc8349f54b85af986ce112ea63cbbd",
+    "scarcity.py": "bc9735bf19dfcfddbcb1b1709ec8708ec6c3eba671b38bc6c31140a03076cf95"
+  }
+}
