@@ -144,8 +144,10 @@ Pool the two target-country locations within each run. Evaluate each target site
 
 Try a small shared grid, for example maximum depth 3 or 5, learning rate 0.05 or 0.1 and 200 or 400 trees. Select one shared configuration using mean 2022 site MAE across B–D. Use the same procedure for the reverse experiment. Keep the original training windows fixed.
 
-- [ ] Freeze the features, thresholds, configurations, exclusions, metrics and reverse-study rules before opening either test set.
-- [ ] Save the selected settings and the code revision. Document that 2022 supplies local validation data in addition to the single local training year.
+- [x] Freeze the features, thresholds, configurations, exclusions, metrics and reverse-study rules before opening either test set.
+- [x] Save the selected settings and the code revision. Document that 2022 supplies local validation data in addition to the single local training year.
+
+[Phase 09 selection and freeze record](reports/freeze/README.md) · 13 December 2026. Both directions are locked. The [supplementary plan](supplement.md) is separate from the original selection.
 
 **Done when** the final evaluation can run without further model selection.
 

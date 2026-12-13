@@ -6,7 +6,7 @@
 
 | Model | Spring MAE (W/m²) | Hybrid reduction |
 |---|---:|---:|
-| Smart persistence | 41.454 | 20.90% |
+| Smart persistence | 41.454 | 20.89% |
 | One local year | 34.371 | 4.59% |
 | All prior local years (2–7) | 33.570 | 2.32% |
 | Hybrid | 32.792 | — |

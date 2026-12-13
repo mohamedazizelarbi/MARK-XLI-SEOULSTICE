@@ -1,6 +1,7 @@
 # Preserve the reference checkout's byte-level experiment hashes.
 *.py text eol=lf
 *.md text eol=lf
+requirements.txt text eol=crlf
 reports/**/*.csv text eol=crlf
 reports/*.csv text eol=crlf
 reports/controlled/*.json text eol=crlf

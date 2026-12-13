@@ -1,0 +1,202 @@
+{
+  "date": "2026-12-13",
+  "code_revision": "110f5e1847128c730f09d13822140ff632ab98ee",
+  "python": "3.11.18",
+  "versions": {
+    "xgboost": "3.2.0",
+    "scikit-learn": "1.9.1",
+    "numpy": "2.4.6",
+    "pandas": "3.1.2",
+    "pvlib": "0.16.1",
+    "pyarrow": "26.0.1"
+  },
+  "features": [
+    "latest",
+    "previous",
+    "oldest",
+    "change",
+    "mean_3h",
+    "fraction",
+    "low_sun",
+    "elevation",
+    "hour_sin",
+    "hour_cos",
+    "day_sin",
+    "day_cos"
+  ],
+  "rules": [
+    "protocol.md",
+    "supplement.md"
+  ],
+  "training_end_exclusive": "2022-01-01 00:00:00+00:00",
+  "validation_year": 2022,
+  "refit": false,
+  "clipping": false,
+  "test_years": [
+    2023,
+    2024
+  ],
+  "test_scored": false,
+  "elevation_strictly_above": 5,
+  "clear_sky_fallback_below": 20,
+  "history_hours": 3,
+  "primary": "Tunisia equal-site MAE(B) minus MAE(C)",
+  "tie_order": [
+    "mean_mae",
+    "depth",
+    "trees",
+    "rate"
+  ],
+  "added_rows": {
+    "Tunisia": 48802,
+    "South Korea": 48828
+  },
+  "directions": {
+    "Tunisia": {
+      "config": {
+        "objective": "reg:squarederror",
+        "random_state": 42,
+        "n_jobs": 1,
+        "tree_method": "hist",
+        "max_depth": 5,
+        "learning_rate": 0.05,
+        "n_estimators": 400,
+        "subsample": 1.0,
+        "colsample_bytree": 1.0
+      },
+      "mean_mae": 23.193344601508112,
+      "models": {
+        "B": {
+          "file": "Tunisia_B.ubj",
+          "sha256": "f5548b42f6b12007793d3e8daae4494b16271a09b5bee198900b30d8374c6824",
+          "negative": 1
+        },
+        "C": {
+          "file": "Tunisia_C.ubj",
+          "sha256": "9a6a1096d45c9672894882a981c2a0f57dc43b696bc2bf174d53eadbd071bc13",
+          "negative": 1
+        },
+        "D": {
+          "file": "Tunisia_D.ubj",
+          "sha256": "22bffa7830339a3a7b3df3e84622ebf98e34973715a2db75dcea0073a4a4f965",
+          "negative": 1
+        }
+      },
+      "masks": {
+        "B": {
+          "train": 8128,
+          "validation": 8128,
+          "train_keys": "6dfc0d5105e7a772eecfa3f460e68b287fd036eaacf3ac7f80265aeaf8ef14f2",
+          "validation_keys": "e13d494cea12dd5ce449a74b3ce9c647ec87c08cb44593792d17ce326bbd52c2"
+        },
+        "C": {
+          "train": 56956,
+          "validation": 8128,
+          "train_keys": "cd8fe2fedf563ca4616315c78201e3ebbc77d2d48a2d7fd80a852aaff85f7546",
+          "validation_keys": "e13d494cea12dd5ce449a74b3ce9c647ec87c08cb44593792d17ce326bbd52c2"
+        },
+        "D": {
+          "train": 56930,
+          "validation": 8128,
+          "train_keys": "e98cd3d505d485d702849cb918e9ea7e6d3e9bf3038c8bb998b6bfe8dd13ef96",
+          "validation_keys": "e13d494cea12dd5ce449a74b3ce9c647ec87c08cb44593792d17ce326bbd52c2"
+        }
+      },
+      "rapid_change_w_m2": {
+        "Tunis": 187.47400000000002,
+        "Tozeur": 203.312
+      }
+    },
+    "South Korea": {
+      "config": {
+        "objective": "reg:squarederror",
+        "random_state": 42,
+        "n_jobs": 1,
+        "tree_method": "hist",
+        "max_depth": 5,
+        "learning_rate": 0.05,
+        "n_estimators": 400,
+        "subsample": 1.0,
+        "colsample_bytree": 1.0
+      },
+      "mean_mae": 27.186457217950164,
+      "models": {
+        "B": {
+          "file": "South_Korea_B.ubj",
+          "sha256": "66adb7233ae0b7bac7c1d775d24c35b6c8f8c409f391aeb777afa06768e4a786",
+          "negative": 0
+        },
+        "C": {
+          "file": "South_Korea_C.ubj",
+          "sha256": "92856966b1011dc755b1ad80c91749e42ef34f883e92db50b40463764c1194ed",
+          "negative": 1
+        },
+        "D": {
+          "file": "South_Korea_D.ubj",
+          "sha256": "2045287b63b1c5d74a6c7fe2d4e4ec8f679429f3bfe8fe801ba962cad11d92c6",
+          "negative": 1
+        }
+      },
+      "masks": {
+        "B": {
+          "train": 8126,
+          "validation": 8134,
+          "train_keys": "de5c64830a9139cba2a54af71ae0192142933a6273dc1675e4dd2d83afc58372",
+          "validation_keys": "9dec2994e638fbdc3038c92a40f80362d9fa731348e7a70399a07ed91bcf9b92"
+        },
+        "C": {
+          "train": 56928,
+          "validation": 8134,
+          "train_keys": "374be9b50d21f1bc1b08db66825c01b0ac4e53d3f7aa1d7aff1b974eaf9a4947",
+          "validation_keys": "9dec2994e638fbdc3038c92a40f80362d9fa731348e7a70399a07ed91bcf9b92"
+        },
+        "D": {
+          "train": 56960,
+          "validation": 8134,
+          "train_keys": "7f089ee1c81c745ff511e06aaf194c023bbf379d4f06d3572e2ce07161749b93",
+          "validation_keys": "9dec2994e638fbdc3038c92a40f80362d9fa731348e7a70399a07ed91bcf9b92"
+        }
+      },
+      "rapid_change_w_m2": {
+        "Seoul": 180.32,
+        "Daegu": 180.53499999999997
+      }
+    }
+  },
+  "sha256": {
+    "data/processed/features.parquet": "ef1363369f414b343884e61286822f54d790361deb26b7301c88ebfa066b0471",
+    "reports/archive/manifest.json": "dc38c829c322a29978c1ea79f2bc3f43df19dabf46be6d714f0cd2571b91ccc0",
+    "reports/coverage.csv": "5e43cbbd7f2212dad75b9ab89be72f5a58ba1f1f51348a279995df77c4f9c783",
+    "reports/exclusions.csv": "72623003d56450253084965f2cead0ac5ee77b05127836956d92e66cafaed7b9",
+    "reports/features/counts.csv": "76bc2e48df089883bfb7a91667721505ce8186dc95d9c3bb91a6e59bf376b05a",
+    "reports/comparison/validation.csv": "91b0d35e074ec1d9255bdec58afc8de65890d75a4dba36f79bf4528e12b4f8dc",
+    "protocol.md": "89e0bb44a91f10e0917e5c502cb314d9bdb49c443996ae407a57f4af1b87b4fa",
+    "supplement.md": "5962fd57a21964db293ae7a577738ed44523a19bac61a21f56a3428c8e614c23",
+    "requirements.txt": "af7cac8478ec154f9adbc3bf7a16c8dac774d8b0f36e383e3c8de89e59089d46",
+    "src/audit_archive.py": "16b9a85d7d0570cf38c791105a1bb3d71a2365f64b78594713d3bf77206e789c",
+    "src/baselines.py": "41b5ad908cb857af25abdfe276740731f089c2e136f82bb951a0ec7d64900f25",
+    "src/clean.py": "fbc4b3693f7b4ff0acf176bbf345a74342853954163866f918c1dd00303396b5",
+    "src/collect.py": "bcfc53a8976485c35ead74d13dc5dfd1907e13d4cdb29430343bfe14d8746369",
+    "src/controlled.py": "59df3c745c4475ac9b42fb0f5e399193b7da573ccffdac76f1aab17d6614c250",
+    "src/evaluate_controlled.py": "59b52ddac3b2b35ff96050d967be9a86a49f93f6ac9a5a62c13115edcee9faee",
+    "src/example_cloud.py": "7853058d564c1d4036d29fa6f16413ce6504b320f535739f4c4ebdeb35162aa3",
+    "src/explore.py": "ffc7507573066fcf449b53f3765ae0e23e6e9bcb6d577015b2208e6331460ee9",
+    "src/features.py": "743ffc5ad1ee1acc981fbf909cee183cf8dd8f9572e7eb6fe6be730f9c9aeb16",
+    "src/freeze.py": "a5113bd0d95ace047b77c38389a29da4dec4cb97b9f12554c1008c39287d0955",
+    "src/historical_replay.py": "7618e63c9d647ae99f8b664661e549aa4ef63dffae745c7265ae1cf2d7189546",
+    "src/pilot.py": "5c1bcdd340e5fee4916ff043f434d0c275c34c18c917cc6a9157d1d54978ea2d",
+    "src/plot_scarcity.py": "2abbd7ffd81772e3a2afbdb34b89f62fd2aa5ba3988276712a6f051443b6b26a",
+    "src/recheck.py": "d3e1afb21e91d6a978e8ec4b6efc743a18daba35a8bf5c76aabe9be613780bb9",
+    "src/scarcity.py": "bc9735bf19dfcfddbcb1b1709ec8708ec6c3eba671b38bc6c31140a03076cf95",
+    "src/seasonal_transfer.py": "ac1ef6a7dbf843146929ed59f7b63f734b92dd3ea6f0030368752e27051503c5",
+    "src/spring.py": "3a472a4e60359acd459a72c10e7607cf9088b15cd9b2508ee8f7bc169d0a7e64",
+    "src/spring_cloud.py": "db9b5d4a16f8e3c03d0095b3aa303de609f4f54a54c867058cb9a0704b73a143",
+    "src/train.py": "1c103f0b884a5edb30ad9ccb3471a3edfdb03b26bc31a3683c8d77bd96d63ed5",
+    "src/validation_margins.py": "e0d949d907cef0f26737ff720de6c1cee23e5a61c7db17bc01e994df9c7d272b",
+    "src/verify_clock.py": "7e1b98608003c5aede9ad38944541047169660be5ca917d018204f28b5c8a34c",
+    "reports/freeze/grid.csv": "f4fae18dbb8f9cc768b40528b6d80a38e3e4a6da90297c244f66ea483c90c6d6",
+    "reports/freeze/negative_predictions.csv": "8ef402b124b54160b41e0b8dc9a6d3ef50e9b92fafe4d54c0f17150ff0e3d14a",
+    "reports/freeze/scores.csv": "959f4c59b504129a42b05ea9b8b01c595e992b4d975875700c8f9d88a6fb8965",
+    "reports/freeze/validation.csv": "1660c3771e85550d7cbb19f2d37669f8ba287897e5dcdb134a4fec2f47efa268"
+  }
+}
