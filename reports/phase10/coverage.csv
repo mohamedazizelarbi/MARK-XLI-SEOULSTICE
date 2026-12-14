@@ -1,0 +1,5 @@
+site,year,expected,present,absent,missing,duplicate,valid,zeros,flagged,invalid_target,low_sun,incomplete_history,excluded,eligible,short_extra_exclusions,short_eligible
+Tunis,2023,8760,8760,0,0,0,8760,4211,0,0,4709,0,4709,4051,0,
+Tunis,2024,8784,8784,0,0,0,8784,4224,0,0,4725,0,4725,4059,0,
+Tozeur,2023,8760,8760,0,0,0,8760,4189,0,0,4684,0,4684,4076,0,
+Tozeur,2024,8784,8784,0,0,0,8784,4204,0,0,4698,0,4698,4086,0,

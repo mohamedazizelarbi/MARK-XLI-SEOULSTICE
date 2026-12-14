@@ -155,13 +155,15 @@ Try a small shared grid, for example maximum depth 3 or 5, learning rate 0.05 or
 
 ### 10 · Evaluate on 2023–2024
 
-- [ ] Export one row per site and target timestamp with observed GHI, predictions, model IDs and quality flags. Verify identical test keys across runs.
-- [ ] Compute daylight MAE in W/m² by site. Average the two site MAEs with equal weights for the primary country result. Include RMSE to expose large misses.
-- [ ] Calculate **transfer gain = MAE(B) − MAE(C)**. Positive values favor adding Korean data. Divide by MAE(B) and multiply by 100 for relative improvement when the denominator is positive. Also compare C with A and D.
-- [ ] Resample matching seven-day blocks of test timestamps with replacement, keeping all models and sites together. Repeat 2,000 times with a fixed seed. Report the 2.5th and 97.5th percentiles of the paired MAE difference. Check sensitivity to 14-day blocks.
-- [ ] Break down errors by year, season and site. For rapid changes, use the training-period 90th percentile of absolute hourly changes at each target site, derived from the shared local training year. Use the realized change only to group errors after prediction.
+- [x] Export one row per site and target timestamp with observed GHI, predictions, model IDs and quality flags. Verify identical test keys across runs.
+- [x] Compute daylight MAE in W/m² by site. Average the two site MAEs with equal weights for the primary country result. Include RMSE to expose large misses.
+- [x] Calculate **transfer gain = MAE(B) − MAE(C)**. Positive values favor adding Korean data. Divide by MAE(B) and multiply by 100 for relative improvement when the denominator is positive. Also compare C with A and D.
+- [x] Resample matching seven-day blocks of test timestamps with replacement, keeping all models and sites together. Repeat 2,000 times with a fixed seed. Report the 2.5th and 97.5th percentiles of the paired MAE difference. Check sensitivity to 14-day blocks.
+- [x] Break down errors by year, season and site. For rapid changes, use the training-period 90th percentile of absolute hourly changes at each target site, derived from the shared local training year. Use the realized change only to group errors after prediction.
 
 **Done when** the results table includes sample sizes, baseline scores, transfer gain and uncertainty. Label a gain whose interval crosses zero as inconclusive.
+
+[Phase 10 results and verification](reports/phase10/README.md)
 
 ### 11 · Reverse the experiment and interpret
 

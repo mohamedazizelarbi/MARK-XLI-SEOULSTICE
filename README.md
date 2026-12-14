@@ -4,7 +4,11 @@
 
 This study asks whether six years of Korean irradiance history help a model trained on just one year of Tunisian data. The comparison also tests whether older local observations would help more. A second experiment swaps the countries.
 
-**Phase 09 complete.** Both directions have [frozen settings and validation scores](reports/freeze/README.md). Adding Korean history increased Tunisian MAE by 3.58% in the [first comparison](reports/comparison/README.md) and reduced it by 1.89% at the selected settings. Seven local years performed best. The 2023–2024 test remains pending.
+**Phase 10 complete.** On [2023–2024 Tunisian test data](reports/phase10/README.md), adding Korean training history reduced MAE by 2.03%. The seven-day interval supports a benefit and the fourteen-day check is inconclusive. Seven local years performed best. The supplementary hybrid improved spring MAE against its matched local control in both years. The reverse study remains pending.
+
+The [four-page Phase 10 report (PDF)](output/pdf/Seoulstice-Phase10.pdf) summarises the test results, seasonal comparisons and uncertainty intervals.
+
+Both directions have [frozen settings and validation scores](reports/freeze/README.md). Adding Korean history increased Tunisian MAE by 3.58% in the [first comparison](reports/comparison/README.md) and reduced it by 1.89% at the selected settings on 2022 validation data.
 
 The [2022 benchmarks](reports/baselines/README.md) and [feature and leakage audit](reports/features/README.md) document the common validation hours.
 
@@ -24,12 +28,16 @@ The [protocol](protocol.md) specifies the forecast clock, information available 
 
 ## Exploratory transfer analyses
 
-The [dated supplementary plan](supplement.md) separates the follow-up questions from the original comparison. No 2023–2024 forecast results are reported.
+The [dated supplementary plan](supplement.md) separates the follow-up questions from the original comparison. The studies below preceded final testing.
 
 - [Limited local history](reports/scarcity/README.md) and a [fixed three-year source replay](reports/scarcity/historical_replay.csv) examine the effect of shorter training windows.
 - [Controlled pretraining](reports/controlled/README.md) reached 24.58 W/m² on 2022 validation with 25 Korean and 175 Tunisian trees. Its lead over the previous 100/100 split was inconclusive.
 - [Seasonal replay](reports/seasonal_transfer/README.md) found lower hybrid MAE than expanding local history in all six springs, with three wins on RMSE.
 - [Cloud diagnostics](reports/spring/README.md) locate most of the net spring advantage in steady heavy cloud. Smart persistence slightly outperformed the hybrid in that subgroup.
+
+## Korean readings at forecast time
+
+A separate [2019–2022 replay](reports/korean_inputs/README.md) tested whether recent Korean irradiance readings could improve the next forecast in Tunisia. The latest Korean readings reduced MAE by just 0.004 W/m², with both uncertainty intervals spanning zero. Matching local clock hours increased MAE in all four years. This follow-up used development data only.
 
 ## Data and checks
 
@@ -44,7 +52,7 @@ The data come from the NASA Langley Research Center POWER Project through the NA
 
 ## Reproduce the study
 
-Use Python 3.11. The following PowerShell commands run from the repository root. The retrieval steps with `--fetch` require internet access. They download missing NASA responses and reuse local files. Run on a fresh checkout to keep the published reports available for comparison through Git.
+Use Python 3.11. The following PowerShell commands reproduce development through Phase 09 at [revision 5ec4bbe](https://github.com/mohamedazizelarbi/Seoulstice/tree/5ec4bbe3dbf0ba60c3c2a21973f1ceeb5903d8cd). Use a separate checkout for development reproduction. The retrieval steps with `--fetch` require internet access. They download missing NASA responses and reuse local files.
 
 ```powershell
 py -3.11 -m venv .venv
@@ -74,6 +82,8 @@ python src/spring.py
 python src/freeze.py
 python -m pytest -q
 ```
+
+For [Phase 10 replay](reports/phase10/README.md#audit-and-reproduction), preserve the original lock and source snapshot. Use the Phase 10 scripts with matching local artefacts. Do not regenerate the lock on the evaluation branch.
 
 On macOS or Linux, create the environment with `python3.11 -m venv .venv` and activate it with `source .venv/bin/activate`. The dependency set was tested on Windows.
 
