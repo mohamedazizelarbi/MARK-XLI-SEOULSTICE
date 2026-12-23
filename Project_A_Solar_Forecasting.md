@@ -1,7 +1,6 @@
 # Project A · Can Korean data improve solar forecasts in Tunisia?
 
 **Mohamed Aziz El Arbi · Business Information Systems** 
-Independent machine learning study for a GKS graduate application 
 **Status** — Phases 01–08 complete. [Archive](reports/archive/README.md) · [Audit](reports/audit.md) · [Training data exploration](reports/exploration/README.md). [2022 benchmarks](reports/baselines/README.md). [Feature audit](reports/features/README.md). [First validation comparison](reports/comparison/README.md). Tuning and final evaluation remain pending.
 
 ## Research question
