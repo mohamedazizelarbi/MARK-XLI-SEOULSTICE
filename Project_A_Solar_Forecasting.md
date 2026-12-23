@@ -179,6 +179,8 @@ Repeat B–D with South Korea as the target and Tunisia as the additional source
 
 **Done when** the conclusion includes the size of the effect, uncertainty, strongest baseline and a plausible limitation. Four grid cells cannot establish a countrywide effect. A common satellite product may also introduce shared estimation errors.
 
+**[Phase 11 complete](reports/phase11/README.md)** - Adding Tunisian history increased Korean MAE by 3.859 W/m² (14.35%). Both uncertainty checks support harm.
+
 ## Week 5 · Prepare the GKS portfolio
 
 ### 12 · Communicate the result

@@ -1,0 +1,61 @@
+{
+  "model_set": "KR11",
+  "lock": "d4f413eb2042194f5eabc7077f97a0cab744cfc2056c18b725e0cb08261b323e",
+  "record": {
+    "config": {
+      "objective": "reg:squarederror",
+      "random_state": 42,
+      "n_jobs": 1,
+      "tree_method": "hist",
+      "max_depth": 5,
+      "learning_rate": 0.05,
+      "n_estimators": 400,
+      "subsample": 1.0,
+      "colsample_bytree": 1.0
+    },
+    "mean_mae": 27.186457217950164,
+    "models": {
+      "B": {
+        "file": "South_Korea_B.ubj",
+        "sha256": "66adb7233ae0b7bac7c1d775d24c35b6c8f8c409f391aeb777afa06768e4a786",
+        "negative": 0
+      },
+      "C": {
+        "file": "South_Korea_C.ubj",
+        "sha256": "92856966b1011dc755b1ad80c91749e42ef34f883e92db50b40463764c1194ed",
+        "negative": 1
+      },
+      "D": {
+        "file": "South_Korea_D.ubj",
+        "sha256": "2045287b63b1c5d74a6c7fe2d4e4ec8f679429f3bfe8fe801ba962cad11d92c6",
+        "negative": 1
+      }
+    },
+    "masks": {
+      "B": {
+        "train": 8126,
+        "validation": 8134,
+        "train_keys": "de5c64830a9139cba2a54af71ae0192142933a6273dc1675e4dd2d83afc58372",
+        "validation_keys": "9dec2994e638fbdc3038c92a40f80362d9fa731348e7a70399a07ed91bcf9b92"
+      },
+      "C": {
+        "train": 56928,
+        "validation": 8134,
+        "train_keys": "374be9b50d21f1bc1b08db66825c01b0ac4e53d3f7aa1d7aff1b974eaf9a4947",
+        "validation_keys": "9dec2994e638fbdc3038c92a40f80362d9fa731348e7a70399a07ed91bcf9b92"
+      },
+      "D": {
+        "train": 56960,
+        "validation": 8134,
+        "train_keys": "7f089ee1c81c745ff511e06aaf194c023bbf379d4f06d3572e2ce07161749b93",
+        "validation_keys": "9dec2994e638fbdc3038c92a40f80362d9fa731348e7a70399a07ed91bcf9b92"
+      }
+    },
+    "rapid_change_w_m2": {
+      "Seoul": 180.32,
+      "Daegu": 180.53499999999997
+    }
+  },
+  "predictions": "e84487a11ed2c3d752c9aea347af1508e0287f81b6d16ac24d5cc80273bd4fd2",
+  "hours": 16285
+}

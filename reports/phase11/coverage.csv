@@ -1,0 +1,5 @@
+site,year,expected,present,absent,missing,duplicate,valid,zeros,flagged,invalid_target,low_sun,incomplete_history,excluded,eligible,short_extra_exclusions,short_eligible
+Seoul,2023,8760,8760,0,0,0,8760,4234,0,0,4696,0,4696,4064,0,
+Seoul,2024,8784,8784,0,0,0,8784,4249,0,0,4712,0,4712,4072,0,
+Daegu,2023,8760,8760,0,0,0,8760,4197,0,0,4690,0,4690,4070,0,
+Daegu,2024,8784,8784,0,0,0,8784,4210,0,0,4705,0,4705,4079,0,

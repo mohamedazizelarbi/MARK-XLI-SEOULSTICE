@@ -8,6 +8,7 @@ reports/controlled/*.json text eol=crlf
 reports/archive/manifest.json text eol=lf
 reports/freeze/*.json text eol=lf
 reports/phase10/predictions.csv text eol=lf
+reports/phase11/predictions.csv text eol=lf
 reports/phase10/run.json text eol=lf
 *.gz binary
 *.png binary
