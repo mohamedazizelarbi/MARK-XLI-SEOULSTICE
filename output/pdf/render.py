@@ -55,7 +55,7 @@ for pg,content in enumerate(pages,1):
     txt(543,799,'WORKING PAPER     •     24 DEC 2026','bold',9,grey,True)
     rect(52,787,491,1,teal)
     rect(52,47,491,.6,grey)
-    txt(52,30,'Mohamed Aziz El Arbi     /     ESEN                                  Tunisia and South Korea     /     2023–2024 evaluation','sans',9,grey)
+    txt(52,30,'Mohamed Aziz El Arbi                                  Tunisia and South Korea     /     2023–2024 evaluation','sans',9,grey)
     txt(543,30,f'{pg}   /   {len(pages)}','bold',10,teal,True)
     y=757
     for p in content.strip().split('\n\n'):
