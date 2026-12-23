@@ -2,11 +2,13 @@
 
 **Can South Korean data improve next-hour solar forecasts in Tunisia?**
 
-[Read the six-page working paper (PDF)](output/pdf/Seoulstice.pdf) · [Editable manuscript](output/pdf/Seoulstice.md) · [Study protocol](protocol.md)
+[Read the seven-page working paper (PDF)](output/pdf/Seoulstice.pdf) · [Editable manuscript](output/pdf/Seoulstice.md) · [Study protocol](protocol.md)
 
 This study asks whether six years of Korean irradiance history help a model trained on just one year of Tunisian data. The comparison also tests whether older local observations would help more. A second experiment swaps the countries.
 
-**Phase 10 complete.** On [2023–2024 Tunisian test data](reports/phase10/README.md), adding Korean training history reduced MAE by 2.03%. The seven-day interval supports a benefit and the fourteen-day check is inconclusive. Seven local years performed best. The supplementary hybrid improved spring MAE against its matched local control in both years. The reverse study remains pending.
+**Phase 10 complete.** On [2023–2024 Tunisian test data](reports/phase10/README.md), adding Korean training history reduced MAE by 2.03%. The seven-day interval supports a benefit and the fourteen-day check is inconclusive. Seven local years performed best. The supplementary hybrid improved spring MAE against its matched local control in both years.
+
+**Phase 11 complete.** In the [reverse study](reports/phase11/README.md), adding Tunisian history increased Korean MAE by 14.35% across Seoul and Daegu. Both block lengths support harm. Seven Korean years performed best.
 
 The [four-page Phase 10 report (PDF)](output/pdf/Seoulstice-Phase10.pdf) summarises the test results, seasonal comparisons and uncertainty intervals.
 
@@ -23,7 +25,7 @@ The [2022 benchmarks](reports/baselines/README.md) and [feature and leakage audi
 | Target | Mean global horizontal irradiance in W/m² over the next complete hour |
 | Sites | Tunis and Tozeur in Tunisia, Seoul and Daegu in South Korea |
 | Training | Local 2021 alone, with overseas 2015–2020, or with local 2015–2020 |
-| Validation and test | 2022 for selection, 2023–2024 reserved for final evaluation |
+| Validation and test | 2022 for selection, 2023–2024 for final evaluation |
 | Primary measure | Reduction in daylight mean absolute error with both target cities weighted equally |
 
 The [protocol](protocol.md) specifies the forecast clock, information available at issue time, comparisons and uncertainty analysis. The [roadmap](Project_A_Solar_Forecasting.md) tracks implementation.
@@ -93,7 +95,7 @@ python src/freeze.py
 python -m pytest -q
 ```
 
-For [Phase 10 replay](reports/phase10/README.md#audit-and-reproduction), preserve the original lock and source snapshot. Use the Phase 10 scripts with matching local artefacts. Do not regenerate the lock on the evaluation branch.
+For [Phase 10 replay](reports/phase10/README.md#audit-and-reproduction), preserve the original lock and source snapshot. Use the Phase 10 scripts with matching local artefacts. Do not regenerate the lock on the evaluation branch. Replay the Korean evaluation with `python src/phase11.py`.
 
 After reproducing Phase 10, run the follow-up scripts in order from the repository root.
 

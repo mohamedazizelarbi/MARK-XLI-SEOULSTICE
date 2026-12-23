@@ -1,12 +1,12 @@
-# Does training on Korean data improve solar forecasts in Tunisia?
+# Does solar forecasting benefit from shared data in Tunisia and South Korea?
 
-Mohamed Aziz El Arbi   /   ESEN   /   Working paper 2   /   14 December 2026
+Mohamed Aziz El Arbi   /   ESEN   /   Working paper 3   /   24 December 2026
 
 ## Abstract
 
 We tested whether six years of Korean solar irradiance observations improve next-hour forecasts when only one year of Tunisian training data is available. Across 16,272 eligible site-hours in Tunis and Tozeur in 2023–2024, pooling reduced equal-city mean absolute error (MAE) from 24.056 to 23.569 W/m². The 2.03% improvement appeared in both cities and years. Its 95% interval excluded zero with seven-day resampling blocks and included zero with fourteen-day blocks. Seven local years gave the lowest MAE, 22.215 W/m².
 
-A separately specified hybrid improved spring MAE against its matched local control in both test years. Most of the gain occurred under steady heavy cloud. In later exploratory comparisons, adding Korean history to a twelve-model ensemble reduced MAE by 4.86% relative to resampling one local year. Older Tunisian examples helped more. Together, the results support considering an overseas archive when local records are short. They leave the importance of the source country unresolved.
+In the reverse test, adding Tunisian history raised Korean MAE from 26.895 to 30.753 W/m² across 16,285 site-hours. Both block lengths supported an increase in error. Seven local years performed best in each direction. A separate hybrid improved spring forecasts in Tunisia, while exploratory ensembles benefited more from older local observations than from Korean examples.
 
 ## 1   Why cross a national boundary?
 
@@ -14,7 +14,7 @@ A site can have a reliable stream of recent observations and little historical d
 
 Research on local and global irradiance models has compared pooling strategies across UK sites [1]. Short-horizon studies have examined how removing the daily solar cycle affects forecasts [2]. We combine a cross-country comparison with a physical benchmark that accounts for the changing position of the sun. We also examine whether recent Korean readings themselves offer useful information at forecast time.
 
-> The primary comparison and supplementary questions were fixed before evaluating Tunisia in 2023–2024 [5]. Sections 5 and 6 report exploratory follow-ups. The reverse Korean evaluation remains pending.
+> We fixed both directions before testing [5]. Sections 5 and 6 report exploratory follow-ups in Tunisia. Section 7 reports the prespecified Korean test [7].
 
 ---
 
@@ -137,9 +137,46 @@ Spring showed the largest mixed gain over one local year, from 31.852 to 29.614.
 
 ---
 
+# Does Tunisian history help Seoul and Daegu?
+
+## 7   Reverse test on the 2023–2024 Korean records
+
+We reversed the training pools and used the saved Korean models without further tuning [7]. The 2022 selection procedure independently chose the same settings as in Tunisia. All 35,088 scheduled site-hours were present. The solar elevation rule excluded 18,803, leaving 8,136 hours in Seoul and 8,149 in Daegu. We scored two negative forecasts as issued, one each from C and D.
+
+Table 4. Forecast errors in W/m². The last two columns give equal weight to the cities.
+
+| Training pool or benchmark | Seoul MAE | Daegu MAE | Mean MAE | Mean RMSE |
+|---|---:|---:|---:|---:|
+| Ordinary persistence | 98.104 | 101.840 | 99.972 | 115.725 |
+| Smart persistence | 30.837 | 30.907 | 30.872 | 46.698 |
+| B · Korea 2021 | 26.743 | 27.046 | 26.895 | 42.581 |
+| C · B plus Tunisia 2015–20 | 31.026 | 30.480 | 30.753 | 44.733 |
+| D · Korea 2015–21 | 24.402 | 24.632 | 24.517 | 40.221 |
+
+Pooling raised MAE by 3.859 W/m² (14.35%). Both cities lost accuracy in both years. The 95% interval for the increase was 2.977 to 4.710 with seven-day blocks and 2.641 to 5.030 with fourteen-day blocks. C beat smart persistence by only 0.119 W/m² and both intervals for that comparison included zero.
+
+## 7.1   When did pooling hurt most?
+
+Table 5. Equal-city MAE in W/m². Seasonal and rapid-change comparisons are descriptive. The rapid-change threshold uses each city's 2021 distribution as in Section 3.
+
+| Sample | Site-hours | B · One year | C · Pooled | D · Seven years |
+|---|---:|---:|---:|---:|
+| 2023 | 8,134 | 27.309 | 31.417 | 24.915 |
+| 2024 | 8,151 | 26.481 | 30.091 | 24.120 |
+| Winter | 3,347 | 18.420 | 27.491 | 16.117 |
+| Spring | 4,443 | 30.634 | 34.685 | 27.831 |
+| Summer | 4,774 | 32.212 | 32.382 | 29.617 |
+| Autumn | 3,721 | 23.225 | 26.899 | 21.566 |
+| Rapid change | 1,579 | 35.544 | 40.778 | 34.281 |
+| Other hours | 14,706 | 25.994 | 29.709 | 23.499 |
+
+Winter accounted for the largest increase in MAE. C underpredicted by 17.721 W/m² on average in winter and overpredicted by 7.718 in summer. Summer MAE fell by 0.017 in Seoul but rose by 0.356 in Daegu. These differences do not establish a weather mechanism.
+
+---
+
 # Interpretation and reproducibility
 
-## 7   How strong is the evidence?
+## 8   How strong is the evidence?
 
 The prespecified Tunisian gain was 0.487 W/m². The seven-day interval favoured pooling. The fourteen-day sensitivity check included a small loss. A one-year local training constraint also required a separate local year for validation. The direction of the validation gain varied across the eight settings, with four favouring pooling. These findings warrant caution when applying the result to another site or learner.
 
@@ -147,11 +184,11 @@ For each block length, 2,000 paired replicates sampled consecutive UTC days with
 
 NASA POWER estimates describe regional conditions. Common retrieval errors, temporal smoothing and revisions may affect transfer. The results do not establish station accuracy, electricity revenue or live data availability. The local resampling arm isolates the benefit of adding this archive over repeating familiar examples. It cannot attribute that benefit uniquely to Korean weather.
 
-## 8   Conclusion and remaining test
+## 9   Conclusion
 
-Korean history helped when Tunisian records were limited, especially in the restricted quarter. Longer local history remained preferable in the annual comparisons. Recent Korean readings offered little evidence of immediate predictive value.
+Pooling reduced error by 2.03% in Tunisia and increased it by 14.35% in South Korea. The Korean loss held under both uncertainty checks. The Tunisian gain was less certain. We evaluated the directions separately and did not formally test the difference between them.
 
-The frozen reverse comparison asks whether Tunisian training data help Seoul and Daegu. In 2022 validation, adding Tunisian examples raised Korean MAE from 26.312 to 31.162 W/m². The Korean 2023–2024 test remains reserved. Its result will be reported separately.
+Seven local years gave the lowest annual MAE in both settings. Where local history is short, teams should test an overseas archive against a local model before adopting it. Four grid cells cannot establish a countrywide effect.
 
 ## References and reproducibility
 
@@ -166,5 +203,7 @@ The frozen reverse comparison asks whether Tunisian training data help Seoul and
 [5] El Arbi, M. A. (2026). Seoulstice. Protocol, code and paired validation results. https://github.com/mohamedazizelarbi/Seoulstice/tree/5ec4bbe3dbf0ba60c3c2a21973f1ceeb5903d8cd
 
 [6] El Arbi, M. A. (2026). Seoulstice. Forecasts, diagnostics and follow-up analyses. https://github.com/mohamedazizelarbi/Seoulstice/tree/f9adacfcbd33ee2fadf76e1faa03936f2b8d9dcf
+
+[7] El Arbi, M. A. (2026). Seoulstice. Frozen Korean evaluation and forecasts. https://github.com/mohamedazizelarbi/Seoulstice/tree/7b52550d51292ea0867899023269c4477495a239
 
 > Working paper. No peer review has been completed. AI assistance was used for code, analysis and drafting. Data credit goes to the NASA Langley Research Center POWER Project.

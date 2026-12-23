@@ -12,7 +12,8 @@ fonts=Path(argv[1]) if len(argv)>1 else Path('C:/Windows/Fonts')
 for key,font in [('body','georgia'),('sans','calibri'),('bold','calibrib')]:
     fm.registerFont(TTFont(key,str(fonts/(font+'.ttf'))))
 c=Canvas('output/pdf/Seoulstice.pdf',pagesize=(595,842),invariant=1)
-c.setTitle('Does training on Korean data improve solar forecasts in Tunisia?')
+pages=Path('output/pdf/Seoulstice.md').read_text(encoding='utf8').split('\n---\n')
+c.setTitle(pages[0].splitlines()[0][2:])
 c.setAuthor('Mohamed Aziz El Arbi')
 ink='#152F40'
 teal='#006D65'
@@ -49,13 +50,13 @@ def draw_table(y,table,pg):
     return y-11
 
 
-for pg,content in enumerate(Path('output/pdf/Seoulstice.md').read_text(encoding='utf8').split('\n---\n'),1):
+for pg,content in enumerate(pages,1):
     txt(52,799,'SEOULSTICE     /     SOLAR FORECASTING','bold',10,teal)
-    txt(543,799,'WORKING PAPER     •     14 DEC 2026','bold',9,grey,True)
+    txt(543,799,'WORKING PAPER     •     24 DEC 2026','bold',9,grey,True)
     rect(52,787,491,1,teal)
     rect(52,47,491,.6,grey)
-    txt(52,30,'Mohamed Aziz El Arbi     /     ESEN                                  Tunisia     /     2023–2024 evaluation','sans',9,grey)
-    txt(543,30,f'{pg}   /   6','bold',10,teal,True)
+    txt(52,30,'Mohamed Aziz El Arbi     /     ESEN                                  Tunisia and South Korea     /     2023–2024 evaluation','sans',9,grey)
+    txt(543,30,f'{pg}   /   {len(pages)}','bold',10,teal,True)
     y=757
     for p in content.strip().split('\n\n'):
         p=p.strip()
@@ -65,7 +66,7 @@ for pg,content in enumerate(Path('output/pdf/Seoulstice.md').read_text(encoding=
             continue
         f,size,h,color,pad,after='body',11.1,16.2,ink,0,10
         if pg in (1,2,3):size,h,after=11.2,16.5,11
-        if pg in (4,6):size,h,after=10.6,15,9
+        if pg in (4,6,7):size,h,after=10.6,15,9
         if pg==5:size,h,after=10.3,14,7
         if p.startswith('# '):
             f,size,h,p,after='body',25 if pg==1 else 23,29,p[2:],6
