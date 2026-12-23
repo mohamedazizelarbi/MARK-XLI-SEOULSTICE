@@ -2,6 +2,8 @@
 
 **Can South Korean data improve next-hour solar forecasts in Tunisia?**
 
+[Read the six-page working paper (PDF)](output/pdf/Seoulstice.pdf) · [Editable manuscript](output/pdf/Seoulstice.md) · [Study protocol](protocol.md)
+
 This study asks whether six years of Korean irradiance history help a model trained on just one year of Tunisian data. The comparison also tests whether older local observations would help more. A second experiment swaps the countries.
 
 **Phase 10 complete.** On [2023–2024 Tunisian test data](reports/phase10/README.md), adding Korean training history reduced MAE by 2.03%. The seven-day interval supports a benefit and the fourteen-day check is inconclusive. Seven local years performed best. The supplementary hybrid improved spring MAE against its matched local control in both years. The reverse study remains pending.
@@ -35,7 +37,15 @@ The [dated supplementary plan](supplement.md) separates the follow-up questions 
 - [Seasonal replay](reports/seasonal_transfer/README.md) found lower hybrid MAE than expanding local history in all six springs, with three wins on RMSE.
 - [Cloud diagnostics](reports/spring/README.md) locate most of the net spring advantage in steady heavy cloud. Smart persistence slightly outperformed the hybrid in that subgroup.
 
-## Korean readings at forecast time
+## Follow-up experiments
+
+The following studies were designed after the primary results were known. The analyses that reuse 2023–2024 are exploratory.
+
+- [Weather matching](reports/matching/README.md) selected Korean examples resembling local training conditions. Matched examples lost to pooling the full archive in all six replay years.
+- [Training proportions](reports/proportion/README.md) compared eleven source mixtures. Moderate Korean shares performed well, with no clear optimum.
+- [Equal-budget ensembles](reports/ensembles/README.md) compared twelve models per approach. Adding Korean observations lowered MAE from 23.756 to 22.601 W/m² versus resampling a single Tunisian year. Using older Tunisian observations instead yielded 22.375 W/m².
+
+### Korean readings at forecast time
 
 A separate [2019–2022 replay](reports/korean_inputs/README.md) tested whether recent Korean irradiance readings could improve the next forecast in Tunisia. The latest Korean readings reduced MAE by just 0.004 W/m², with both uncertainty intervals spanning zero. Matching local clock hours increased MAE in all four years. This follow-up used development data only.
 
@@ -84,6 +94,23 @@ python -m pytest -q
 ```
 
 For [Phase 10 replay](reports/phase10/README.md#audit-and-reproduction), preserve the original lock and source snapshot. Use the Phase 10 scripts with matching local artefacts. Do not regenerate the lock on the evaluation branch.
+
+After reproducing Phase 10, run the follow-up scripts in order from the repository root.
+
+```powershell
+python src/korean_inputs.py
+python src/match_cloud.py --fetch
+python src/match_hours.py
+python src/score_matches.py
+python src/proportion.py select
+python src/proportion.py evaluate
+python src/proportion_stats.py
+python src/ensembles.py
+python src/ensemble_stats.py
+python -m pytest -q
+```
+
+To typeset the manuscript, use Python with ReportLab installed and run `python output/pdf/render.py`. The renderer uses Georgia, Calibri and Calibri Bold from the Windows fonts directory by default. Its optional first argument specifies a different folder containing those font files.
 
 On macOS or Linux, create the environment with `python3.11 -m venv .venv` and activate it with `source .venv/bin/activate`. The dependency set was tested on Windows.
 
