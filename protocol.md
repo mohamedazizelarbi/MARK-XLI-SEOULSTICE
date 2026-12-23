@@ -1,6 +1,6 @@
 # Seoulstice · Can Korean history improve next-hour solar forecasts in Tunisia?
 
-Mohamed Aziz El Arbi · ESEN · Phase 01 protocol v1 · 12 December 2026
+Mohamed Aziz El Arbi · Phase 01 protocol v1 · 12 December 2026
 
 **[2022 baseline scores](reports/baselines/README.md) are available. Transfer results remain pending.** This is a retrospective test of a simulated shortage of local training data. The primary question is whether adding 2015–2020 Korean examples to 2021 Tunisian examples lowers daylight mean absolute error (MAE) in Tunis and Tozeur. We expect lower error for C than B. Harm and inconclusive differences are equally reportable. Swapping countries is a separate secondary study.
 
