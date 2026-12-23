@@ -11,3 +11,4 @@ reports/phase10/predictions.csv text eol=lf
 reports/phase10/run.json text eol=lf
 *.gz binary
 *.png binary
+*.pdf binary

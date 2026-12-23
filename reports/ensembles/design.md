@@ -1,0 +1,9 @@
+# Equal-budget ensembles · 14 December 2026
+
+Exploratory follow-up. The 2023–24 Tunisian evaluation and the choice of 6,096 added rows have already been seen. Leave Phase 11 paused. Reproduce the old Korean ensemble at 22.63431564520615 from its twelve archived prediction columns, seeds 200–211. Do not choose a seed or adjust the design after scoring.
+
+Compare three new twelve-member ensembles with identical training budgets and seed schedules (300–311). Each member uses every one of the 8,128 eligible 2021 Tunisian rows once plus 6,096 bootstrap draws with replacement. Draw the extra examples from 2021 Tunisia, 2015–20 Korea or 2015–20 Tunisia respectively. Use the previous 0.75 Korean allocation summed across cities to fix each source year and month quota. Map earlier years to 2021 for the one-year control. Select within each pool across both cities using the same random quantiles. The previous experiment sampled Korean rows without replacement and used city-specific quotas. Keep that benchmark separate.
+
+The three arms get 14,224 row presentations per model and 400 depth-5 trees at rate 0.05, with the frozen 12 predictors, single-thread learner and model seed 42. This fixes nominal training work and permits differences in unique examples and execution time. The seven-year ensemble samples older history, so compare separately with the published model trained on all seven local years.
+
+Average all 12 raw predictions per arm before scoring. Report equal-city MAE, RMSE, year, season and site breakdowns on the 16,272 matched Tunisian targets. Evaluate one-year minus mixed, seven-year minus mixed, one-year minus seven-year and the prior record minus each arm. Estimate paired moving-block intervals with 2,000 draws, seed 42, seven and fourteen UTC days. Report how gains compare with individual members. This isolates adding a particular archive under this sampling method. No inference about uniquely Korean weather or a fresh independent test.

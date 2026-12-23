@@ -1,0 +1,9 @@
+# Korean sample size study · 14 December 2026
+
+Phase 11 remains paused. This is exploratory. The Tunisian 2023–24 results have been seen. No Korean test data or new tuning. All models use Phase 09 Tunisia parameters, the twelve original predictors and the same one local training year. The benchmark is the mean of five separate MAEs at 1:1, seeds 42–46, from the matching experiment. Reproduce its exact predictions.
+
+For each local example try 0, 0.125, 0.25, 0.5, 0.75, 1, 1.25, 1.5, 2 and 3 Korean examples, plus all available. Round counts to the nearest integer. Preserve the previous random controls' site/year/month counts at 1:1. Scale these counts with largest-remainder rounding, redistributing overflow where a stratum runs out. Use nested random permutations within strata to compare sizes fairly. Fit local and full only once per fold. Hold XGBoost seed 42 fixed.
+
+Select one rule using the minimum mean of annual equal-city MAEs across 2019–22 and sampling seeds 100–105, breaking ties by fewer Korean examples. Keep each fold's local year immediately before evaluation and the Korean source from 2015 through two years before evaluation. Save the ranking before running the new evaluation. No seed selection.
+
+Apply the selected rule to 2021 Tunisia plus 2015–20 Korea and score on the original 16,272 Tunisian hours in 2023–24. Evaluate the same grid descriptively with fresh seeds 200–211. Compare the mean of individual scores against both 23.348711251982884 and the contemporaneous 1:1 mean. Report seed dispersion and paired day-block intervals (2,000 draws, seed 42, seven and fourteen days) conditional on the fitted models. As a separate practical check also score the average prediction across all twelve seeds at the selected size and at 1:1. No switch to another size in response to results.

@@ -1,0 +1,13 @@
+{
+  "rule": "0.5",
+  "hashes": {
+    "design.md": "c4c9d65672587bbcee29407becf4548656631b78aa5055cf119eca268f7de561",
+    "ranking.csv": "e039166c8677e41a9f7866f6b7b050d568d1972e851c20dfa1ba672a594eec69",
+    "development.csv": "ced691db5cd749f7762eaf77972ce32871bf850b8defba5ff480b6638526b28d",
+    "proportion.py": "0aeb9ad1cf14011c2b0a89b67c06a0597e96dabe98b555924b1c3a43454096a9",
+    "matches_2019.csv.gz": "0340e4f82edcb14e185b9e45eacbe7dd9b8266fd7254c50334847b339f077064",
+    "matches_2020.csv.gz": "d0ac244ec7a150195c3a3fc4ffa0b058d98d9e611d8808b3421d997bd4de006a",
+    "matches_2021.csv.gz": "8c4a3c4c5edb2cb18781efd032f0bb328b9600b4b760c1211a528bbf0688cd24",
+    "matches_2022.csv.gz": "92871ff0cac003a882cf8b0f72998443157cf3d6fbe607ec186cb65f0f6cccd4"
+  }
+}
